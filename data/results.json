@@ -230,7 +230,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -348,7 +349,9 @@
      "kind": "count",
      "source": "prompt",
      "q": "How many children are visible?",
-     "zh": "孩子的数量是 2"
+     "zh": "孩子的数量是 2",
+     "target": "children",
+     "expected": 2
     },
     {
      "id": "t02.14",
@@ -444,7 +447,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans right.",
-     "zh": "镜头向右摇"
+     "zh": "镜头向右摇",
+     "camera": "pan_right"
     }
    ]
   },
@@ -674,7 +678,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -896,7 +901,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera tilts up.",
-     "zh": "镜头向上摇"
+     "zh": "镜头向上摇",
+     "camera": "tilt_up"
     }
    ]
   },
@@ -1094,7 +1100,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms out.",
-     "zh": "镜头拉远"
+     "zh": "镜头拉远",
+     "camera": "zoom_out"
     }
    ]
   },
@@ -1316,7 +1323,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans left.",
-     "zh": "镜头向左摇"
+     "zh": "镜头向左摇",
+     "camera": "pan_left"
     }
    ]
   },
@@ -1434,7 +1442,9 @@
      "kind": "count",
      "source": "prompt",
      "q": "How many basketball players are visible?",
-     "zh": "球员的数量是 2"
+     "zh": "球员的数量是 2",
+     "target": "basketball players",
+     "expected": 2
     },
     {
      "id": "t07.14",
@@ -1546,7 +1556,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -1752,7 +1763,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms in.",
-     "zh": "镜头推近"
+     "zh": "镜头推近",
+     "camera": "zoom_in"
     }
    ]
   },
@@ -1870,7 +1882,9 @@
      "kind": "count",
      "source": "prompt",
      "q": "How many penguins are visible?",
-     "zh": "企鹅的数量是 3"
+     "zh": "企鹅的数量是 3",
+     "target": "penguins",
+     "expected": 3
     },
     {
      "id": "t09.14",
@@ -1974,7 +1988,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera tilts down.",
-     "zh": "镜头向下摇"
+     "zh": "镜头向下摇",
+     "camera": "tilt_down"
     }
    ]
   },
@@ -2196,7 +2211,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans left.",
-     "zh": "镜头向左摇"
+     "zh": "镜头向左摇",
+     "camera": "pan_left"
     }
    ]
   },
@@ -2418,7 +2434,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera tilts down.",
-     "zh": "镜头向下摇"
+     "zh": "镜头向下摇",
+     "camera": "tilt_down"
     }
    ]
   },
@@ -2640,7 +2657,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -2870,7 +2888,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans right.",
-     "zh": "镜头向右摇"
+     "zh": "镜头向右摇",
+     "camera": "pan_right"
     }
    ]
   },
@@ -3076,7 +3095,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans left.",
-     "zh": "镜头向左摇"
+     "zh": "镜头向左摇",
+     "camera": "pan_left"
     }
    ]
   },
@@ -3202,7 +3222,9 @@
      "kind": "count",
      "source": "prompt",
      "q": "How many books in the stack are visible?",
-     "zh": "那摞书的本数是 3"
+     "zh": "那摞书的本数是 3",
+     "target": "books in the stack",
+     "expected": 3
     },
     {
      "id": "t15.15",
@@ -3298,7 +3320,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -3424,7 +3447,9 @@
      "kind": "count",
      "source": "prompt",
      "q": "How many people in the rowboat are visible?",
-     "zh": "船上的人数是 2"
+     "zh": "船上的人数是 2",
+     "target": "people in the rowboat",
+     "expected": 2
     },
     {
      "id": "t16.15",
@@ -3520,7 +3545,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms out.",
-     "zh": "镜头拉远"
+     "zh": "镜头拉远",
+     "camera": "zoom_out"
     }
    ]
   },
@@ -3750,7 +3776,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms in.",
-     "zh": "镜头推近"
+     "zh": "镜头推近",
+     "camera": "zoom_in"
     }
    ]
   },
@@ -3964,7 +3991,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera tilts up.",
-     "zh": "镜头向上摇"
+     "zh": "镜头向上摇",
+     "camera": "tilt_up"
     }
    ]
   },
@@ -4186,7 +4214,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms in.",
-     "zh": "镜头推近"
+     "zh": "镜头推近",
+     "camera": "zoom_in"
     }
    ]
   },
@@ -4424,7 +4453,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans left.",
-     "zh": "镜头向左摇"
+     "zh": "镜头向左摇",
+     "camera": "pan_left"
     }
    ]
   },
@@ -4638,7 +4668,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans right.",
-     "zh": "镜头向右摇"
+     "zh": "镜头向右摇",
+     "camera": "pan_right"
     }
    ]
   },
@@ -4844,7 +4875,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans right.",
-     "zh": "镜头向右摇"
+     "zh": "镜头向右摇",
+     "camera": "pan_right"
     }
    ]
   },
@@ -5058,7 +5090,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -5256,7 +5289,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans right.",
-     "zh": "镜头向右摇"
+     "zh": "镜头向右摇",
+     "camera": "pan_right"
     }
    ]
   },
@@ -5462,7 +5496,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms in.",
-     "zh": "镜头推近"
+     "zh": "镜头推近",
+     "camera": "zoom_in"
     }
    ]
   },
@@ -5676,7 +5711,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -5866,7 +5902,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms out.",
-     "zh": "镜头拉远"
+     "zh": "镜头拉远",
+     "camera": "zoom_out"
     }
    ]
   },
@@ -6080,7 +6117,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -6278,7 +6316,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera tilts up.",
-     "zh": "镜头向上摇"
+     "zh": "镜头向上摇",
+     "camera": "tilt_up"
     }
    ]
   },
@@ -6476,7 +6515,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans left.",
-     "zh": "镜头向左摇"
+     "zh": "镜头向左摇",
+     "camera": "pan_left"
     }
    ]
   },
@@ -6674,7 +6714,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms in.",
-     "zh": "镜头推近"
+     "zh": "镜头推近",
+     "camera": "zoom_in"
     }
    ]
   },
@@ -6864,7 +6905,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera tilts down.",
-     "zh": "镜头向下摇"
+     "zh": "镜头向下摇",
+     "camera": "tilt_down"
     }
    ]
   },
@@ -7086,7 +7128,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -7292,7 +7335,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms in.",
-     "zh": "镜头推近"
+     "zh": "镜头推近",
+     "camera": "zoom_in"
     }
    ]
   },
@@ -7498,7 +7542,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera tilts down.",
-     "zh": "镜头向下摇"
+     "zh": "镜头向下摇",
+     "camera": "tilt_down"
     }
    ]
   },
@@ -7688,7 +7733,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans left.",
-     "zh": "镜头向左摇"
+     "zh": "镜头向左摇",
+     "camera": "pan_left"
     }
    ]
   },
@@ -7878,7 +7924,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera zooms out.",
-     "zh": "镜头拉远"
+     "zh": "镜头拉远",
+     "camera": "zoom_out"
     }
    ]
   },
@@ -8076,7 +8123,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera pans right.",
-     "zh": "镜头向右摇"
+     "zh": "镜头向右摇",
+     "camera": "pan_right"
     }
    ]
   },
@@ -8282,7 +8330,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera stays static.",
-     "zh": "镜头固定不动"
+     "zh": "镜头固定不动",
+     "camera": "static"
     }
    ]
   },
@@ -8456,7 +8505,8 @@
      "kind": "camera",
      "source": "tool",
      "q": "The camera tilts up.",
-     "zh": "镜头向上摇"
+     "zh": "镜头向上摇",
+     "camera": "tilt_up"
     }
    ]
   }
