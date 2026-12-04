@@ -12,7 +12,7 @@
 <nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>视频评测</a><ul><li><a href="index.html" aria-current="page">概览</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="../report-kling-4.0-2026-12-02.pdf">报告</a></li></ul></div></nav>
 <main>
 <section class="hero"><div class="wrap">
-<p class="eyebrow">T2V_Eval 核心题库 · 2026-12-02</p>
+<p class="eyebrow">T2V_Eval 核心题库 · 2026-12-04</p>
 <h1>视频生成评测</h1>
 <p class="lead">20 条文生视频与 20 条图生视频提示词，每条附一份逐项的是/否检查表，共 987 项：不只给一个分数，还指出视频没做到提示词里的哪一条要求。</p>
 <div class="ctas"><a class="btn" href="results.html">查看结果</a><a class="more" href="prompts.html">浏览题目与视频</a><a class="more" href="../report-kling-4.0-2026-12-02.pdf">技术报告（PDF）</a></div>
@@ -22,13 +22,18 @@
 <p class="note center">Kling 4.0 生成的视频（每题样本 0），点击查看该题的全部视频与逐项判定。</p>
 </div></section>
 <section class="section alt" id="reports"><div class="wrap">
-<h2>已评测的模型</h2>
-<p class="sub">每条提示词生成 3 个视频，judge 为 DeepSeek Flash V4.1-1017，区间按提示词聚类 bootstrap。分数只与同一题库、同一 judge 设置下的其他运行比较。</p>
+<h2>收录的模型</h2>
+<p class="sub">Kling 4.0 每条提示词生成 3 个视频，judge 为 DeepSeek Flash V4.1-1017，区间按提示词聚类 bootstrap；分数只与同一题库、同一 judge 设置下的其他运行比较。MAGI-2 目前只有视频，尚未评分。</p>
 <div class="mcard">
 <div class="mhead"><span class="dot m1"></span><h3>Kling 4.0</h3><div class="id">快手可灵 AI · <span class="mono">kling-4.0</span> · 评测于 2026-12-02</div></div>
 <div class="bigs"><div><div class="big">92.2</div><div class="cap">T2V 总分 ↑ [90.2, 94.1]</div></div><div><div class="big">86.9</div><div class="cap">I2V 总分 ↑ [83.6, 90.0]</div></div></div>
 <ul class="specs"><li><b>92.3</b><span>T2V 质量分 ↑</span></li><li><b>92.0</b><span>T2V 遵循分 ↑</span></li><li><b>89.7</b><span>I2V 质量分 ↑</span></li><li><b>84.2</b><span>I2V 遵循分 ↑</span></li><li><b>120</b><span>视频数（每题 3 个）</span></li><li><b>1,200 元</b><span>生成费用（官方价）</span></li><li><b>206 / 272 秒</b><span>生成时间中位数（T2V / I2V）</span></li><li><b>$0.71</b><span>judge 评分费用（1,089 次调用）</span></li></ul>
 <p class="mlinks"><a class="more" href="results.html">结果</a><a class="more" href="../report-kling-4.0-2026-12-02.pdf">技术报告（PDF）</a></p>
+</div><div class="mcard">
+<div class="mhead"><span class="dot m2"></span><h3>MAGI-2</h3><div class="id">Sand AI · <span class="mono">magi-2</span> · 生成于 2026-12-03 至 12-04</div></div>
+<p class="mstatus"><span class="pill">未评分</span> 已收录 16 个视频：T2V 10 个、I2V 6 个，每题 1 个。judge 尚未运行，没有得分，下面的结论只针对 Kling 4.0。</p>
+<ul class="specs"><li><b>10 / 20</b><span>有视频的 T2V 题</span></li><li><b>6 / 20</b><span>有视频的 I2V 题</span></li><li><b>1080p · 10 秒</b><span>生成设置</span></li><li><b>v2</b><span>提示词版本</span></li></ul>
+<p class="mlinks"><a class="more" href="prompts.html">在“题目”中查看它的视频</a></p>
 </div>
 <p class="note">↑ 越高越好。总分为十个维度的平均，质量分为画面质量、时序一致性、运动质量、物理合理性与结构保真的平均，遵循分为其余五个维度的平均；方括号内为 95% 区间。T2V 与 I2V 的题目和维度不同，两套的总分不直接比较。</p>
 </div></section>
@@ -50,7 +55,7 @@
 </div></section>
 </main>
 <footer><div class="wrap">
-<p>BAI AI Lab 视频生成评测 · 数据截至 2026-12-02</p>
+<p>BAI AI Lab 视频生成评测 · 数据截至 2026-12-04</p>
 <p>题库、生成与评分用 <a href="https://github.com/BAI-AI-Lab/T2V_Eval">T2V_Eval</a>。视频由被测模型的官方 API 生成，本站播放的是 480p 压缩副本；I2V 输入图取自 VBench-I2V 图集（据其<a href="https://github.com/Vchitect/VBench/tree/master/vbench2_beta_i2v">说明</a>，原图来自 Pexels 与 Pixabay）。</p>
 <p>全部数据：<a href="../data/results.json">data/results.json</a></p>
 <p>另一种版式：<a href="../index.html">BAI 版式</a></p><p>如有任何问题，联系 <a href="https://alberthx86.github.io/" target="_blank" rel="noopener">Albert Huang</a>。</p>

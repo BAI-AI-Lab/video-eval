@@ -1,5 +1,5 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "benchmark": "T2V_Eval core suites: 20 T2V + 20 I2V prompts with itemized yes/no checklists",
  "judge": "DeepSeek Flash V4.1-1017 (deepseek-flash), 16 frames, one call per dimension; camera items by CoTracker + RANSAC",
  "scoring": "video dim score = share of passed items; dim score = mean over videos; total = mean over dims; 95% CI = prompt-clustered Poisson bootstrap, B=2000, seed 0",
@@ -8517,6 +8517,7 @@
    "name": "Kling 4.0",
    "vendor": "快手可灵 AI",
    "api_model": "kling-4.0",
+   "scored": true,
    "evaluated": "2026-12-02",
    "settings": "720p，10 秒，24 fps；T2V 画幅 16:9，I2V 输出随输入图",
    "sampling": "样本 0、1 用 v2 提示词（末尾有 “One continuous shot, no cuts.”），样本 2 用 v1 提示词",
@@ -14352,6 +14353,130 @@
       "i20.19": 1,
       "i20.20": 0
      }
+    }
+   ]
+  },
+  {
+   "id": "magi-2",
+   "name": "MAGI-2",
+   "vendor": "Sand AI",
+   "api_model": "magi-2",
+   "scored": false,
+   "settings": "1080p，10 秒，25 fps，画幅 16:9（T2V 与 I2V 都在请求中给出）；接口默认同时生成音频",
+   "sampling": "第 1 轮只生成每题的样本 0（v2 提示词），Sand 账户余额用完后停止；本站收录已下载的视频",
+   "generated": "2026-12-03 至 12-04",
+   "videos": [
+    {
+     "suite": "t2v",
+     "prompt": "t01",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t01-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t02",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t02-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t03",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t03-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t04",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t04-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t05",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t05-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t06",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t06-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t07",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t07-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t08",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t08-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t09",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t09-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t10",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/t2v/t10-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i01",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/i2v/i01-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i02",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/i2v/i02-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i03",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/i2v/i03-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i04",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/i2v/i04-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i05",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/i2v/i05-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i06",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/magi-2/i2v/i06-0.mp4"
     }
    ]
   }
