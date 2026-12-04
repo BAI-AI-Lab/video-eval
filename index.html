@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>视频生成评测 · BAI AI Lab</title>
+<meta name="description" content="T2V_Eval 核心题库（20 条 T2V 与 20 条 I2V 提示词，987 个逐项检查项）上的视频生成模型评测：Kling 4.0">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>视频评测</a><ul><li><a href="index.html" aria-current="page">概览</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="report-kling-4.0-2026-12-02.pdf">报告</a></li></ul></div></nav>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">T2V_Eval 核心题库 · 2026-12-02</p>
+<h1>视频生成评测</h1>
+<p class="lead">20 条文生视频与 20 条图生视频提示词，每条附一份逐项的是/否检查表，共 987 项：不只给一个分数，还指出视频没做到提示词里的哪一条要求。</p>
+<div class="ctas"><a class="btn" href="results.html">查看结果</a><a class="more" href="prompts.html">浏览题目与视频</a><a class="more" href="report-kling-4.0-2026-12-02.pdf">技术报告（PDF）</a></div>
+</div></section>
+<section class="section tight"><div class="wrap">
+<div class="vgrid four"><a class="vcard" href="p/t01.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/t2v/t01-0.jpg" src="v/kling-4.0/t2v/t01-0.mp4"></video><p class="vcap"><b>t01</b> 明亮的现代厨房里，一位系黄色围裙的女人把一个鸡蛋磕进玻璃碗（碗在红色平底锅左边），然后用叉子把蛋打散。镜头固定在台面高度不动。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/t02.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/t2v/t02-0.jpg" src="v/kling-4.0/t2v/t02-0.mp4"></video><p class="vcap"><b>t02</b> 黄昏时分，两个穿红色雨衣、蓝色雨靴的孩子在湿漉漉的石板路上从左往右跑，踩过水坑溅起水花，店铺暖色灯光倒映在水面上。镜头向右摇跟着他们。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/i01.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/i2v/i01-0.jpg" src="v/kling-4.0/i2v/i01-0.mp4"></video><p class="vcap"><b>i01</b> 戴紫色头盔的小孩用双脚蹬地，骑着浅蓝色平衡车沿小路慢慢向右滑行，低头看了看前轮，身后的树篱飘下几片叶子。镜头向右摇跟着她。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/i02.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/i2v/i02-0.jpg" src="v/kling-4.0/i2v/i02-0.mp4"></video><p class="vcap"><b>i02</b> 球员向前挥拍，正手击中网球，球越过球网向右飞去；随后他退回准备姿势。镜头向右摇跟着球。一镜到底，不切换镜头。</p></a></div>
+<p class="note center">Kling 4.0 生成的视频（每题样本 0），点击查看该题的全部视频与逐项判定。</p>
+</div></section>
+<section class="section alt" id="reports"><div class="wrap">
+<h2>已评测的模型</h2>
+<p class="sub">每条提示词生成 3 个视频，judge 为 DeepSeek Flash V4.1-1017，区间按提示词聚类 bootstrap。分数只与同一题库、同一 judge 设置下的其他运行比较。</p>
+<div class="mcard">
+<div class="mhead"><span class="dot m1"></span><h3>Kling 4.0</h3><div class="id">快手可灵 AI · <span class="mono">kling-4.0</span> · 评测于 2026-12-02</div></div>
+<div class="bigs"><div><div class="big">92.2</div><div class="cap">T2V 总分 ↑ [90.2, 94.1]</div></div><div><div class="big">86.9</div><div class="cap">I2V 总分 ↑ [83.6, 90.0]</div></div></div>
+<ul class="specs"><li><b>92.3</b><span>T2V 质量分 ↑</span></li><li><b>92.0</b><span>T2V 遵循分 ↑</span></li><li><b>89.7</b><span>I2V 质量分 ↑</span></li><li><b>84.2</b><span>I2V 遵循分 ↑</span></li><li><b>120</b><span>视频数（每题 3 个）</span></li><li><b>1,200 元</b><span>生成费用（官方价）</span></li><li><b>206 / 272 秒</b><span>生成时间中位数（T2V / I2V）</span></li><li><b>$0.71</b><span>judge 评分费用（1,089 次调用）</span></li></ul>
+<p class="mlinks"><a class="more" href="results.html">结果</a><a class="more" href="report-kling-4.0-2026-12-02.pdf">技术报告（PDF）</a></p>
+</div>
+<p class="note">↑ 越高越好。总分为十个维度的平均，质量分为画面质量、时序一致性、运动质量、物理合理性与结构保真的平均，遵循分为其余五个维度的平均；方括号内为 95% 区间。T2V 与 I2V 的题目和维度不同，两套的总分不直接比较。</p>
+</div></section>
+<section class="section"><div class="wrap">
+<h2>要点</h2>
+<p class="sub">Kling 4.0 的结果，数字均来自本次评测记录，计算方法见“原理”，完整分析见技术报告。</p>
+<div class="tiles">
+<a class="card" href="results.html#kind"><p class="k">最难的是事件的先后顺序</p><p class="v">69.4%</p>
+<p>T2V 中要求的事件按先后顺序发生的检查项通过率，I2V 为 70.4%。动作与事件维度只有 85.6 与 81.9 分：事件本身常能出现，多步事件的先后与完成度更难满足。</p></a>
+<a class="card" href="results.html#main"><p class="k">I2V 要求的小幅变化</p><p class="v">67.8</p>
+<p>I2V“文本要求的变化”维度的得分，十三个维度中最低。低运动幅度的题要求“描述中的小幅运动看得见，其余画面保持平静”，这一项只通过 62.5%。</p></a>
+<a class="card" href="results.html#cuts"><p class="k">一句话去掉了切镜</p><p class="v">3/20 → 0/40</p>
+<p>Kling 4.0 默认开启智能分镜，接口没有开关。不要求一镜到底时，3/20 个 T2V 视频从全景切到特写；提示词末尾加上 “One continuous shot, no cuts.” 后，40 个视频中没有切镜。</p></a>
+<a class="card" href="results.html#spread"><p class="k">同一提示词的视频差别明显</p><p class="v">ICC 0.31</p>
+<p>只看两个 v2 视频，T2V 总分的组内相关系数为 0.31，I2V 为 0.48；两个视频的总分相差中位数为 2.9 与 5.4 分。</p></a>
+<div class="card wide"><p class="k">结论</p>
+<p>Kling 4.0 的 T2V 总分为 92.2，I2V 为 86.9。它的长处是 T2V 的时序一致性、运动质量、属性绑定与内容完整，以及 I2V 的时序一致性与首帧主体保真（均在 95 分以上）；短处是多步事件的完成与先后顺序，以及 I2V 中提示词要求的小幅变化。同一提示词的视频之间差别很大，评测这类模型应为每条提示词生成多个视频并报告区间。生成 120 个视频按官方价计 1,200 元，judge 评分约 4.74 元，只占约 0.4%。</p></div>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>BAI AI Lab 视频生成评测 · 数据截至 2026-12-02</p>
+<p>题库、生成与评分用 <a href="https://github.com/BAI-AI-Lab/T2V_Eval">T2V_Eval</a>。视频由被测模型的官方 API 生成，本站播放的是 480p 压缩副本；I2V 输入图取自 VBench-I2V 图集（原图来自 Pexels 与 Pixabay）。</p>
+<p>全部数据：<a href="data/results.json">data/results.json</a></p>
+<p>如有任何问题，联系 <a href="https://alberthx86.github.io/" target="_blank" rel="noopener">Albert Huang</a>。</p>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
