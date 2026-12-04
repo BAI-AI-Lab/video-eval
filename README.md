@@ -7,6 +7,7 @@ BAI AI Lab 视频生成模型评测的结果网站：https://bai-ai-lab.github.i
 - 结果：目前收录 Kling 4.0（2026-12-02）：各维度得分与 95% 区间、逐题得分、检查项类型、一镜到底的影响、同一提示词视频之间的差别、厂商声称对照与成本；每道题的 3 个视频和它们在每个检查项上的判定。
 - 报告：`report-kling-4.0-2026-12-02.pdf`。数据：`data/results.json`。
 - 视频：`v/<模型>/` 是被测模型官方 API 生成的视频的 480p 压缩副本；`img/` 是 I2V 输入图，取自 VBench-I2V 图集（原图来自 Pexels 与 Pixabay）。
+- BAI 版式：同样的内容按 BAI Capital AI Lab 门户的版式放在 `bai/`（https://bai-ai-lab.github.io/video-eval/bai/ ），共用根目录的视频与数据。
 
 本仓库的页面由 T2V_Eval 的 `web/build.py` 生成，不要手改；修改生成器后重新生成并推送。视频与输入图由 `web/site_media.sh` 在评测机上制作后拷入本仓库，生成页面时不会删除。
 
