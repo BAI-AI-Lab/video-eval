@@ -9,14 +9,14 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>视频评测</a><ul><li><a href="index.html">概览</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html" aria-current="page">原理</a></li><li><a href="results.html">结果</a></li><li><a href="report-kling-4.0-2026-12-02.pdf">报告</a></li></ul></div></nav>
+<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>视频生成评测 · VIDEO BENCH</em></span></a><ul><li><a href="index.html">概览</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html" aria-current="page">原理</a></li><li><a href="results.html">结果</a></li><li><a href="report-kling-4.0-2026-12-02.pdf" class="cta">报告</a></li></ul></div></nav>
 <main>
 <section class="hero small"><div class="wrap">
-<h1>原理</h1>
+<p class="kicker">Method · 原理</p><h1>原理</h1>
 <p class="lead">逐项的是/否检查表、每个维度一次 judge 调用、工具测量的镜头运动，以及按提示词聚类的区间。</p>
 </div></section>
 <section class="section tight"><div class="wrap">
-<h2>为什么要逐项检查</h2>
+<p class="kicker">Why · 为什么</p><h2>为什么要逐项检查</h2>
 <p>现有的视频生成评测大多用专门模型逐维度打连续分 <span class="cite">[<a href="method.html#ref-1">1</a>, <a href="method.html#ref-2">2</a>, <a href="method.html#ref-3">3</a>]</span>，或给整段视频一个总分 <span class="cite">[<a href="method.html#ref-4">4</a>, <a href="method.html#ref-5">5</a>]</span>。这样评测新模型至少有三个不足：</p>
 <ul class="list">
 <li><b>定位不到失败。</b>连续分或整段分数降低时，看不出是哪一条要求没做到：是事件没发生、顺序错了、镜头没按要求运动，还是手指多了一根。</li>
@@ -24,7 +24,7 @@
 <li><b>没有区间。</b>同一条提示词多次生成的视频差别很大，只给点估计时，模型之间的差距和抽样波动混在一起 <span class="cite">[<a href="method.html#ref-6">6</a>]</span>。</li>
 </ul>
 
-<h2 class="mt">题库</h2>
+<p class="kicker">Benchmark · 题库</p><h2 class="mt">题库</h2>
 <p class="sub">20 条 T2V 与 20 条 I2V 提示词，每条附一份逐项的检查表，共 987 项。</p>
 <ul class="list">
 <li><b>一项一事实，一项一维度。</b>每个检查项只陈述一件可以从画面判断的事，并只属于一个维度；一处错误（例如多出一根手指）只在一个维度扣分。</li>
@@ -39,7 +39,7 @@
 <div class="tw"><table><thead><tr><th>维度</th><th>分组</th><th>检查什么</th><th class="n">T2V 项数</th><th class="n">I2V 项数</th></tr></thead><tbody><tr><td class="nw">画面质量</td><td class="nw">质量</td><td>清晰度，水印与字幕，渲染瑕疵，光照与色彩</td><td class="n">80</td><td class="n">80</td></tr><tr><td class="nw">时序一致性</td><td class="nw">质量</td><td>无跳变与切镜，主体与背景前后一致，无闪烁</td><td class="n">100</td><td class="n">100</td></tr><tr><td class="nw">运动质量</td><td class="nw">质量</td><td>运动流畅、速度自然，运动幅度符合描述</td><td class="n">60</td><td class="n">60</td></tr><tr><td class="nw">物理合理性</td><td class="nw">质量</td><td>重力、碰撞、流体、倒影等（条件项）</td><td class="n">43</td><td class="n">40</td></tr><tr><td class="nw">结构保真</td><td class="nw">质量</td><td>人、动物与物体无多出、缺少或粘连的部分</td><td class="n">43</td><td class="n">35</td></tr><tr><td class="nw">动作与事件</td><td class="nw">遵循</td><td>要求的事件发生（事件项）且先后顺序正确（顺序项）</td><td class="n">52</td><td class="n">38</td></tr><tr><td class="nw">镜头与风格</td><td class="nw">遵循</td><td>镜头运动（工具测量）与要求的画风</td><td class="n">25</td><td class="n">20</td></tr><tr><td class="nw">内容完整</td><td class="nw">遵循</td><td>要求的主体与场景都出现，数量正确</td><td class="n">27</td><td class="n">—</td></tr><tr><td class="nw">属性绑定</td><td class="nw">遵循</td><td>颜色、材质、服装等属性落在正确的对象上</td><td class="n">54</td><td class="n">—</td></tr><tr><td class="nw">空间关系</td><td class="nw">遵循</td><td>相对位置与运动方向</td><td class="n">34</td><td class="n">—</td></tr><tr><td class="nw">首帧主体保真</td><td class="nw">遵循</td><td>主体的外观与输入图一致</td><td class="n">—</td><td class="n">24</td></tr><tr><td class="nw">首帧背景保真</td><td class="nw">遵循</td><td>首帧与背景和输入图一致</td><td class="n">—</td><td class="n">41</td></tr><tr><td class="nw">文本要求的变化</td><td class="nw">遵循</td><td>提示词要求的变化发生</td><td class="n">—</td><td class="n">31</td></tr></tbody></table></div>
 <p class="note">T2V 与 I2V 各用其中十个维度。I2V 的输入图取自 VBench-I2V 图集 <span class="cite">[<a href="method.html#ref-2">2</a>]</span>。v2 题库在 v1 每条提示词末尾加一句 “One continuous shot, no cuts.”，题号、检查表与输入图都不变。</p>
 
-<h2 class="mt">评分</h2>
+<p class="kicker">Scoring · 评分</p><h2 class="mt">评分</h2>
 <div class="steps">
 <div class="card"><h4>抽帧</h4><p>从首帧到末帧均匀抽取 16 帧，长边缩放到 768 像素，JPEG 质量 85。</p></div>
 <div class="card"><h4>每个维度一次调用</h4><p>输入系统说明、I2V 的输入图、16 帧与本维度的检查项；画面质量、时序一致性与运动质量另附 v1 英文提示词。</p></div>
@@ -53,19 +53,25 @@
 <h3>统计方法</h3>
 <p>区间采用按提示词聚类的 Poisson bootstrap <span class="cite">[<a href="method.html#ref-9">9</a>]</span>：每次重抽样给每条提示词一个 Poisson(1) 权重，按权重重算各维度的加权平均，共 B = 2000 次，随机种子固定为 0，取 2.5% 与 97.5% 分位数。权重只取决于提示词，同一提示词在各维度中权重相同，因此总分的区间计入了维度之间通过共享提示词产生的相关。比较两版提示词时，同一提示词在两组中使用同一组权重，得到配对差值的区间；另按题做精确双侧符号检验，相差不到 0.05 分记为持平。同一提示词几个视频之间的一致程度用单因素随机效应的组内相关系数 ICC(1) 衡量。</p>
 
-<h2 class="mt">被测模型与设置</h2>
+<p class="kicker">Setup · 设置</p><h2 class="mt">被测模型与设置</h2>
 <div class="tw"><table><thead><tr><th>模型</th><th>API 模型名</th><th>生成设置</th><th>每题 3 个视频</th><th>生成时间</th></tr></thead><tbody><tr><td class="nw"><span class="dot m1"></span> Kling 4.0</td><td class="nw"><span class="mono">kling-4.0</span></td><td>720p，10 秒，24 fps；T2V 画幅 16:9，I2V 输出随输入图</td><td>样本 0、1 用 v2 提示词（末尾有 “One continuous shot, no cuts.”），样本 2 用 v1 提示词</td><td class="nw">2026-11-30 至 12-01</td></tr></tbody></table></div>
 <p class="note">judge 为 DeepSeek Flash V4.1-1017（API 模型名 <span class="mono">deepseek-flash</span>）<span class="cite">[<a href="method.html#ref-10">10</a>, <a href="method.html#ref-11">11</a>]</span>，所有模型用同一组 judge 设置评分。Kling 4.0 默认开启智能分镜，接口没有关闭的开关 <span class="cite">[<a href="method.html#ref-12">12</a>]</span>；它的 T2V 与 I2V 接口也没有音频参数 <span class="cite">[<a href="method.html#ref-13">13</a>]</span>；judge 只看画面。</p>
 
-<h2 class="mt">参考文献</h2>
+<p class="kicker">References · 参考文献</p><h2 class="mt">参考文献</h2>
 <ol class="refs"><li id="ref-1">Ziqi Huang, Yinan He, Jiashuo Yu, et al. VBench: Comprehensive Benchmark Suite for Video Generative Models. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024. <a href="https://doi.org/10.1109/CVPR52733.2024.02060">https://doi.org/10.1109/CVPR52733.2024.02060</a></li><li id="ref-2">Ziqi Huang, Fan Zhang, Xiaojie Xu, et al. VBench++: Comprehensive and Versatile Benchmark Suite for Video Generative Models. IEEE Transactions on Pattern Analysis and Machine Intelligence, 48(3):3268–3285, 2026. <a href="https://doi.org/10.1109/TPAMI.2025.3633890">https://doi.org/10.1109/TPAMI.2025.3633890</a></li><li id="ref-3">Yaofang Liu, Xiaodong Cun, Xuebo Liu, et al. EvalCrafter: Benchmarking and Evaluating Large Video Generation Models. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024. <a href="https://doi.org/10.1109/CVPR52733.2024.02090">https://doi.org/10.1109/CVPR52733.2024.02090</a></li><li id="ref-4">Xuan He, Dongfu Jiang, Ge Zhang, et al. VideoScore: Building Automatic Metrics to Simulate Fine-grained Human Feedback for Video Generation. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2024. <a href="https://doi.org/10.18653/v1/2024.emnlp-main.127">https://doi.org/10.18653/v1/2024.emnlp-main.127</a></li><li id="ref-5">Yuanxin Liu, Rui Zhu, Shuhuai Ren, et al. UVE: Are MLLMs Unified Evaluators for AI-Generated Videos? Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2025. <a href="https://openreview.net/forum?id=jjdqnI8mTt">https://openreview.net/forum?id=jjdqnI8mTt</a></li><li id="ref-6">Evan Miller. Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations. arXiv:2411.00640, 2024. <a href="https://arxiv.org/abs/2411.00640">https://arxiv.org/abs/2411.00640</a></li><li id="ref-7">Nikita Karaev, Ignacio Rocco, Benjamin Graham, et al. CoTracker: It Is Better to Track Together. Computer Vision – ECCV 2024, 2024. <a href="https://doi.org/10.1007/978-3-031-73033-7_2">https://doi.org/10.1007/978-3-031-73033-7_2</a></li><li id="ref-8">Martin A. Fischler, Robert C. Bolles. Random Sample Consensus: A Paradigm for Model Fitting with Applications to Image Analysis and Automated Cartography. Communications of the ACM, 24(6):381–395, 1981. <a href="https://doi.org/10.1145/358669.358692">https://doi.org/10.1145/358669.358692</a></li><li id="ref-9">B. Efron. Bootstrap Methods: Another Look at the Jackknife. The Annals of Statistics, 7(1):1–26, 1979. <a href="https://doi.org/10.1214/aos/1176344552">https://doi.org/10.1214/aos/1176344552</a></li><li id="ref-10">DeepSeek. Models &amp; Pricing. 2026. <a href="https://api-docs.deepseek.com/quick_start/pricing">https://api-docs.deepseek.com/quick_start/pricing</a></li><li id="ref-11">DeepSeek. Vision (Image Understanding). 2026. <a href="https://api-docs.deepseek.com/guides/vision/">https://api-docs.deepseek.com/guides/vision/</a></li><li id="ref-12">Kuaishou Technology. Kling 4.0 使用指南. 2026. <a href="https://klingai.com/document-api/api/usage-guide/kling-4-0">https://klingai.com/document-api/api/usage-guide/kling-4-0</a></li><li id="ref-13">Kuaishou Technology. Kling 4.0 - 文生视频. 2026. <a href="https://klingai.com/document-api/api/video/4-0/text-to-video">https://klingai.com/document-api/api/video/4-0/text-to-video</a></li></ol>
 </div></section>
 </main>
-<footer><div class="wrap">
-<p>BAI AI Lab 视频生成评测 · 数据截至 2026-12-02</p>
-<p>题库、生成与评分用 <a href="https://github.com/BAI-AI-Lab/T2V_Eval">T2V_Eval</a>。视频由被测模型的官方 API 生成，本站播放的是 480p 压缩副本；I2V 输入图取自 VBench-I2V 图集（据其<a href="https://github.com/Vchitect/VBench/tree/master/vbench2_beta_i2v">说明</a>，原图来自 Pexels 与 Pixabay）。</p>
-<p>全部数据：<a href="data/results.json">data/results.json</a></p>
-<p>另一种版式：<a href="bai/index.html">BAI 版式</a></p><p>如有任何问题，联系 <a href="https://alberthx86.github.io/" target="_blank" rel="noopener">Albert Huang</a>。</p>
+<footer class="ft"><div class="wrap">
+<div class="ft-top">
+<div class="ft-brand"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>视频生成评测 · VIDEO BENCH</em></span></a>
+<p class="ft-slogan">逐项检查表评测视频生成模型<br><i>Itemized checklists · per-item verdicts · prompt-clustered intervals</i></p></div>
+<div class="ft-col"><h4>页面</h4><a href="index.html">概览</a><a href="prompts.html">题目</a><a href="method.html">原理</a><a href="results.html">结果</a><a href="report-kling-4.0-2026-12-02.pdf">报告</a></div>
+<div class="ft-col"><h4>数据与代码</h4><a href="data/results.json">data/results.json</a><a href="https://github.com/BAI-AI-Lab/T2V_Eval">T2V_Eval</a><a href="classic/index.html">Apple 风格版式</a></div>
+</div>
+<div class="ft-bottom">
+<p>BAI AI Lab 视频生成评测 · 数据截至 2026-12-02。视频由被测模型的官方 API 生成，本站播放的是 480p 压缩副本；I2V 输入图取自 VBench-I2V 图集（据其<a href="https://github.com/Vchitect/VBench/tree/master/vbench2_beta_i2v">说明</a>，原图来自 Pexels 与 Pixabay）。</p>
+<p>如有任何问题，联系 <a href="https://alberthx86.github.io/" target="_blank" rel="noopener">Albert Huang</a>。</p>
+</div>
 </div></footer>
 <script src="assets/app.js"></script>
 </body>
