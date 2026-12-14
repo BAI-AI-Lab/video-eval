@@ -233,7 +233,93 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        2,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "attribute": 0,
+      "camera_style": 0,
+      "content": 0,
+      "motion": 1,
+      "physics": -1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": -1,
+      "temporal": -1,
+      "visual": -1
+     },
+     "astra": [
+      1,
+      -1,
+      -1,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        0,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "attribute": 0,
+      "content": 0,
+      "motion": 0,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      -1,
+      0,
+      0
+     ]
+    }
+   }
   },
   {
    "id": "t02",
@@ -450,7 +536,93 @@
      "zh": "镜头向右摇",
      "camera": "pan_right"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        0,
+        0,
+        -1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 1,
+      "camera_style": 0,
+      "content": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      2,
+      2,
+      1,
+      2
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        1,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        1,
+        -2,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "attribute": 0,
+      "content": 0,
+      "motion": 0,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      1,
+      -1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      2,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "t03",
@@ -681,7 +853,93 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -2,
+        0,
+        -2,
+        -2
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "attribute": 0,
+      "camera_style": 0,
+      "content": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      0,
+      -1,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        0,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "attribute": 1,
+      "content": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      1,
+      -1,
+      0
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      -1,
+      1,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "t04",
@@ -904,7 +1162,93 @@
      "zh": "镜头向上摇",
      "camera": "tilt_up"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        0,
+        1,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 1,
+      "camera_style": 0,
+      "content": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 0,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        2,
+        1,
+        0,
+        2
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 1,
+      "content": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": -1,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 0,
+      "visual": -1
+     },
+     "astra": [
+      2,
+      2,
+      1,
+      2
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "t05",
@@ -1103,7 +1447,93 @@
      "zh": "镜头拉远",
      "camera": "zoom_out"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "attribute": 0,
+      "camera_style": 0,
+      "content": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        1,
+        0,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "attribute": 1,
+      "content": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "t06",
@@ -1326,7 +1756,94 @@
      "zh": "镜头向左摇",
      "camera": "pan_left"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        -1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "attribute": 0,
+      "camera_style": 1,
+      "content": 0,
+      "motion": 0,
+      "physics": 0,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 0,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -1,
+        0,
+        -1,
+        -1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        0,
+        1,
+        1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "attribute": 1,
+      "camera_style": 1,
+      "content": 0,
+      "motion": 1,
+      "physics": 0,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 0,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      1,
+      -1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "t07",
@@ -1559,7 +2076,93 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -1,
+        -1,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -2,
+        -1,
+        -1,
+        -1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": -1,
+      "attribute": 0,
+      "camera_style": 0,
+      "content": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 0,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": -1,
+      "attribute": 0,
+      "content": 0,
+      "motion": 0,
+      "physics": -1,
+      "realism": -1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 0,
+      "visual": -1
+     },
+     "astra": [
+      1,
+      -1,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      -1,
+      1,
+      0
+     ]
+    }
+   }
   },
   {
    "id": "t08",
@@ -1766,7 +2369,93 @@
      "zh": "镜头推近",
      "camera": "zoom_in"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        0,
+        1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "attribute": 0,
+      "camera_style": 0,
+      "content": 1,
+      "motion": -1,
+      "physics": 1,
+      "realism": -1,
+      "spatial": 0,
+      "structure": -1,
+      "temporal": -1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -1,
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        0,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "attribute": 0,
+      "content": 1,
+      "motion": 1,
+      "physics": 0,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": -1,
+      "visual": -1
+     },
+     "astra": [
+      -1,
+      -1,
+      0,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      -1,
+      1,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "t09",
@@ -1991,7 +2680,94 @@
      "zh": "镜头向下摇",
      "camera": "tilt_down"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "attribute": 0,
+      "camera_style": 1,
+      "content": 0,
+      "motion": 0,
+      "physics": 0,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 0,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      -1,
+      1,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        -1,
+        1,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 0,
+      "camera_style": 1,
+      "content": 0,
+      "motion": 0,
+      "physics": 0,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "t10",
@@ -2214,7 +2990,93 @@
      "zh": "镜头向左摇",
      "camera": "pan_left"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -1,
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": -1,
+      "attribute": 0,
+      "camera_style": 0,
+      "content": 0,
+      "motion": 1,
+      "physics": -1,
+      "realism": 1,
+      "spatial": -1,
+      "structure": 0,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "attribute": 0,
+      "content": 0,
+      "motion": 0,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": -1,
+      "temporal": -1,
+      "visual": -1
+     },
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      1,
+      2,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "t11",
@@ -2437,7 +3299,92 @@
      "zh": "镜头向下摇",
      "camera": "tilt_down"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        1,
+        1,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        -1,
+        -2,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "attribute": -1,
+      "content": 0,
+      "motion": 1,
+      "physics": 0,
+      "realism": 1,
+      "spatial": -1,
+      "structure": 0,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        2,
+        2,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "attribute": 0,
+      "content": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": -1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "t12",
@@ -2660,7 +3607,94 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        1,
+        -1,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "attribute": 1,
+      "camera_style": 0,
+      "content": 1,
+      "motion": 1,
+      "physics": 0,
+      "realism": 1,
+      "spatial": -1,
+      "structure": 1,
+      "temporal": 0,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      1,
+      2,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 1,
+      "camera_style": 0,
+      "content": 1,
+      "motion": 1,
+      "physics": -1,
+      "realism": 0,
+      "spatial": 1,
+      "structure": 0,
+      "temporal": 0,
+      "visual": -1
+     },
+     "astra": [
+      1,
+      -1,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   }
   },
   {
    "id": "t13",
@@ -2891,7 +3925,92 @@
      "zh": "镜头向右摇",
      "camera": "pan_right"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -2,
+        0,
+        -2,
+        -2
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        -1,
+        1,
+        1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "attribute": 0,
+      "content": 0,
+      "motion": -1,
+      "physics": 0,
+      "realism": 0,
+      "spatial": 1,
+      "structure": 0,
+      "temporal": -1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      1,
+      1,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        0,
+        0,
+        2
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "attribute": 1,
+      "content": 0,
+      "motion": -1,
+      "physics": 0,
+      "realism": 0,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": -1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      1,
+      0,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   }
   },
   {
    "id": "t14",
@@ -3098,7 +4217,92 @@
      "zh": "镜头向左摇",
      "camera": "pan_left"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -1,
+        0,
+        -1,
+        -1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        2,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "attribute": -1,
+      "content": 0,
+      "motion": -1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "attribute": -1,
+      "content": 0,
+      "motion": 0,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": -1,
+      "temporal": -1,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      -1,
+      2,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "t15",
@@ -3323,7 +4527,92 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -2,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 0,
+      "attribute": -1,
+      "content": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 0,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      -1,
+      0,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -1,
+        -1,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        1,
+        -2,
+        -1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 0,
+      "content": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 0,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      1,
+      -1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "t16",
@@ -3548,7 +4837,94 @@
      "zh": "镜头拉远",
      "camera": "zoom_out"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -2,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "attribute": -1,
+      "camera_style": 1,
+      "content": 0,
+      "motion": 0,
+      "physics": -1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": -1,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -2,
+        -2,
+        -1,
+        -1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        -1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": -1,
+      "attribute": 0,
+      "camera_style": 1,
+      "content": 1,
+      "motion": 0,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      -1,
+      0,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      -1,
+      0,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "t17",
@@ -3779,7 +5155,94 @@
      "zh": "镜头推近",
      "camera": "zoom_in"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        2,
+        -1,
+        2,
+        2
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        2,
+        1,
+        2,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 0,
+      "camera_style": 1,
+      "content": 0,
+      "motion": 1,
+      "physics": 0,
+      "realism": 1,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      1,
+      0,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        2,
+        0,
+        1,
+        2
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 0,
+      "camera_style": 1,
+      "content": 0,
+      "motion": 1,
+      "physics": 0,
+      "realism": 1,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      1,
+      1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   }
   },
   {
    "id": "t18",
@@ -3994,7 +5457,92 @@
      "zh": "镜头向上摇",
      "camera": "tilt_up"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        0,
+        -1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "attribute": 0,
+      "content": 0,
+      "motion": 0,
+      "physics": -1,
+      "realism": -1,
+      "spatial": 0,
+      "structure": -1,
+      "temporal": 0,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      1,
+      0,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        -1,
+        0,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        2,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "attribute": 1,
+      "content": 1,
+      "motion": -1,
+      "physics": -1,
+      "realism": -1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      0,
+      -1,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "t19",
@@ -4217,7 +5765,92 @@
      "zh": "镜头推近",
      "camera": "zoom_in"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        0,
+        1,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        2,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": -1,
+      "attribute": 0,
+      "content": 0,
+      "motion": -1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 0,
+      "temporal": 1,
+      "visual": -1
+     },
+     "astra": [
+      1,
+      -1,
+      1,
+      0
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        2,
+        1,
+        1,
+        1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": -1,
+      "attribute": -1,
+      "content": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 0,
+      "structure": 1,
+      "temporal": 1,
+      "visual": -1
+     },
+     "astra": [
+      1,
+      -1,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      -1,
+      1,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "t20",
@@ -4456,7 +6089,92 @@
      "zh": "镜头向左摇",
      "camera": "pan_left"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        0,
+        0,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        2,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "attribute": 1,
+      "content": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 1,
+      "structure": 1,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "attribute": 1,
+      "content": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "spatial": 1,
+      "structure": 0,
+      "temporal": 1,
+      "visual": 1
+     },
+     "astra": [
+      2,
+      1,
+      2,
+      2
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      0,
+      2,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "i01",
@@ -4671,7 +6389,93 @@
      "zh": "镜头向右摇",
      "camera": "pan_right"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        0,
+        1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "background_fidelity": 1,
+      "camera_style": 0,
+      "motion": -1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": 1,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        -1,
+        0,
+        -1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        2,
+        0,
+        1,
+        1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 0,
+      "background_fidelity": 1,
+      "motion": 0,
+      "physics": 0,
+      "realism": 0,
+      "structure": 1,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": 0,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "i02",
@@ -4878,7 +6682,93 @@
      "zh": "镜头向右摇",
      "camera": "pan_right"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        0,
+        -1,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "camera_style": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": 0,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      -1,
+      -1,
+      0
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        0,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "background_fidelity": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 0,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      0,
+      1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      0,
+      1,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "i03",
@@ -5093,7 +6983,93 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        0,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "background_fidelity": 1,
+      "camera_style": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 0,
+      "structure": -1,
+      "subject_fidelity": 0,
+      "temporal": 0,
+      "text_change": 0,
+      "visual": -1
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        -1,
+        0,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "background_fidelity": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": -1,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      0,
+      -1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
   },
   {
    "id": "i04",
@@ -5292,7 +7268,93 @@
      "zh": "镜头向右摇",
      "camera": "pan_right"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        0,
+        1,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 0,
+      "background_fidelity": 0,
+      "camera_style": 0,
+      "motion": 0,
+      "physics": -1,
+      "realism": 0,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": 0,
+      "text_change": -1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      1,
+      0,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 0,
+      "background_fidelity": 0,
+      "motion": 1,
+      "physics": -1,
+      "realism": 0,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "i05",
@@ -5499,7 +7561,93 @@
      "zh": "镜头推近",
      "camera": "zoom_in"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "background_fidelity": -1,
+      "camera_style": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 0,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": 1,
+      "visual": -1
+     },
+     "astra": [
+      2,
+      1,
+      -1,
+      2
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        0,
+        1,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        0,
+        -1,
+        2
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": -1,
+      "motion": 0,
+      "physics": 0,
+      "realism": 1,
+      "structure": 0,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": 1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      2,
+      0,
+      1,
+      2
+     ]
+    }
+   }
   },
   {
    "id": "i06",
@@ -5714,7 +7862,93 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        0,
+        -2,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": -1,
+      "camera_style": 0,
+      "motion": -1,
+      "physics": 0,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 1,
+      "temporal": 0,
+      "text_change": 0,
+      "visual": -1
+     },
+     "astra": [
+      -1,
+      0,
+      -1,
+      0
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        -2
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": -1,
+      "motion": 1,
+      "physics": 1,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": 0,
+      "visual": -1
+     },
+     "astra": [
+      1,
+      -1,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      -1,
+      1,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "i07",
@@ -5905,7 +8139,92 @@
      "zh": "镜头拉远",
      "camera": "zoom_out"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": -1,
+      "text_change": 0,
+      "visual": -1
+     },
+     "astra": [
+      -1,
+      -1,
+      0,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        0,
+        1,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -2,
+        -1,
+        -2,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "background_fidelity": 1,
+      "motion": -1,
+      "physics": 0,
+      "realism": 0,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      -1,
+      -1,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "i08",
@@ -6120,7 +8439,92 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        0,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": 0,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": 0,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        0,
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "background_fidelity": -1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": 0,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      1,
+      1,
+      0
+     ]
+    }
+   }
   },
   {
    "id": "i09",
@@ -6319,7 +8723,92 @@
      "zh": "镜头向上摇",
      "camera": "tilt_up"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        0,
+        1,
+        1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": -1,
+      "motion": -1,
+      "physics": 1,
+      "realism": 0,
+      "structure": 1,
+      "subject_fidelity": -1,
+      "temporal": -1,
+      "text_change": 0,
+      "visual": -1
+     },
+     "astra": [
+      0,
+      -1,
+      0,
+      1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": -1,
+      "motion": 0,
+      "physics": 0,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": -1,
+      "text_change": -1,
+      "visual": -1
+     },
+     "astra": [
+      -1,
+      -1,
+      0,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      0,
+      0,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "i10",
@@ -6518,7 +9007,90 @@
      "zh": "镜头向左摇",
      "camera": "pan_left"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -2,
+        0,
+        -2,
+        -2
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        0,
+        -1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "aesthetics": 0,
+      "background_fidelity": 1,
+      "motion": -1,
+      "physics": -1,
+      "realism": 0,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 0
+     },
+     "astra": [
+      -2,
+      -1,
+      -2,
+      -2
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        0,
+        -1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "aesthetics": 1,
+      "background_fidelity": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": 1,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      0,
+      0,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -2,
+      0,
+      -1,
+      -2
+     ]
+    }
+   }
   },
   {
    "id": "i11",
@@ -6717,7 +9289,92 @@
      "zh": "镜头推近",
      "camera": "zoom_in"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        1,
+        2,
+        2
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        0,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "motion": 0,
+      "physics": -1,
+      "realism": -1,
+      "structure": -1,
+      "subject_fidelity": 0,
+      "temporal": -1,
+      "text_change": 0,
+      "visual": -1
+     },
+     "astra": [
+      0,
+      -1,
+      1,
+      0
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": 1,
+      "motion": -1,
+      "physics": -1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      -1,
+      0,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      0,
+      1,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "i12",
@@ -6908,7 +9565,92 @@
      "zh": "镜头向下摇",
      "camera": "tilt_down"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 0,
+      "background_fidelity": 0,
+      "motion": 0,
+      "physics": 0,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": 0,
+      "text_change": 1,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      0,
+      0,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        0,
+        0,
+        2
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 1,
+      "background_fidelity": 0,
+      "motion": 0,
+      "physics": 0,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": -1,
+      "temporal": -1,
+      "text_change": 1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   }
   },
   {
    "id": "i13",
@@ -7131,7 +9873,92 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        1,
+        0,
+        1,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        0,
+        -1,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": 0,
+      "background_fidelity": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 0
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      0
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        0,
+        1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "background_fidelity": 1,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      0,
+      1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      1,
+      0,
+      1,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "i14",
@@ -7338,7 +10165,92 @@
      "zh": "镜头推近",
      "camera": "zoom_in"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -2,
+        0,
+        -2,
+        -2
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        -1,
+        0,
+        -1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": -1,
+      "structure": -1,
+      "subject_fidelity": -1,
+      "temporal": 0,
+      "text_change": -1,
+      "visual": -1
+     },
+     "astra": [
+      -2,
+      0,
+      -1,
+      -2
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        0,
+        0,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "background_fidelity": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 0,
+      "subject_fidelity": -1,
+      "temporal": 0,
+      "text_change": 1,
+      "visual": 1
+     },
+     "astra": [
+      -2,
+      0,
+      -1,
+      -2
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      0,
+      0,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "i15",
@@ -7545,7 +10457,92 @@
      "zh": "镜头向下摇",
      "camera": "tilt_down"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -2,
+        0,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": 1,
+      "motion": -1,
+      "physics": -1,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": 0,
+      "visual": -1
+     },
+     "astra": [
+      -1,
+      0,
+      0,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -2,
+        -1,
+        -2,
+        -1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": -1,
+      "text_change": 0,
+      "visual": 1
+     },
+     "astra": [
+      1,
+      0,
+      -1,
+      1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -2,
+      0,
+      -1,
+      -2
+     ]
+    }
+   }
   },
   {
    "id": "i16",
@@ -7736,7 +10733,92 @@
      "zh": "镜头向左摇",
      "camera": "pan_left"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        1,
+        -2,
+        -1
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": 1,
+      "motion": -1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": 0,
+      "visual": 0
+     },
+     "astra": [
+      -2,
+      -1,
+      -1,
+      -2
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        -1,
+        1,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 0,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      0,
+      -1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -2,
+      -1,
+      -1,
+      -2
+     ]
+    }
+   }
   },
   {
    "id": "i17",
@@ -7927,7 +11009,92 @@
      "zh": "镜头拉远",
      "camera": "zoom_out"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 1,
+      "aesthetics": 1,
+      "background_fidelity": 0,
+      "motion": 1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 0,
+      "temporal": 0,
+      "text_change": -1,
+      "visual": 1
+     },
+     "astra": [
+      0,
+      1,
+      -1,
+      0
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "background_fidelity": 1,
+      "motion": -1,
+      "physics": 1,
+      "realism": 1,
+      "structure": 1,
+      "subject_fidelity": 0,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      0,
+      1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -2,
+      -1,
+      -2,
+      -2
+     ]
+    }
+   }
   },
   {
    "id": "i18",
@@ -8126,7 +11293,92 @@
      "zh": "镜头向右摇",
      "camera": "pan_right"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": 0,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 0,
+      "temporal": -1,
+      "text_change": 0,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      0,
+      -1,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        2,
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        1,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": -1,
+      "temporal": -1,
+      "text_change": 1,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      0,
+      0,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      -1,
+      0,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "i19",
@@ -8333,7 +11585,92 @@
      "zh": "镜头固定不动",
      "camera": "static"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        0,
+        0,
+        0,
+        1
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        0,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": 0,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": 1,
+      "structure": 0,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": -1,
+      "visual": 1
+     },
+     "astra": [
+      -1,
+      0,
+      -1,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        1,
+        1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": 0,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": 0,
+      "structure": 0,
+      "subject_fidelity": 1,
+      "temporal": 1,
+      "text_change": 0,
+      "visual": 0
+     },
+     "astra": [
+      -1,
+      0,
+      -1,
+      -1
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      0,
+      -1,
+      -1
+     ]
+    }
+   }
   },
   {
    "id": "i20",
@@ -8508,7 +11845,92 @@
      "zh": "镜头向上摇",
      "camera": "tilt_up"
     }
-   ]
+   ],
+   "pairwise_magi2_vs_kling40": {
+    "sample_0": {
+     "human": [
+      {
+       "rater": 3,
+       "scores": [
+        -1,
+        -1,
+        -1,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": -1,
+      "temporal": -1,
+      "text_change": -1,
+      "visual": -1
+     },
+     "astra": [
+      -1,
+      0,
+      -1,
+      -1
+     ]
+    },
+    "sample_1": {
+     "human": [
+      {
+       "rater": 1,
+       "scores": [
+        2,
+        0,
+        2,
+        2
+       ]
+      },
+      {
+       "rater": 2,
+       "scores": [
+        -1,
+        -1,
+        0,
+        0
+       ]
+      }
+     ],
+     "claude_dims": {
+      "action": -1,
+      "aesthetics": -1,
+      "background_fidelity": 0,
+      "motion": -1,
+      "physics": -1,
+      "realism": -1,
+      "structure": 0,
+      "subject_fidelity": 1,
+      "temporal": 0,
+      "text_change": -1,
+      "visual": -1
+     },
+     "astra": [
+      -2,
+      -1,
+      -1,
+      -2
+     ]
+    },
+    "sample_2": {
+     "human": [],
+     "claude_dims": null,
+     "astra": [
+      -1,
+      -1,
+      -1,
+      1
+     ]
+    }
+   }
   }
  ],
  "models": [
