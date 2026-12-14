@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "benchmark": "T2V_Eval core suites: 20 T2V + 20 I2V prompts",
  "comparison": {
   "models": [
@@ -19820,6 +19820,298 @@
      "sample": 2,
      "prompt_version": "v2",
      "file": "v/magi-2/i2v/i20-2.mp4"
+    }
+   ]
+  },
+  {
+   "id": "happywan-prime",
+   "name": "happywan-prime",
+   "vendor": "千问 MaaS",
+   "api_model": "happywan-prime",
+   "checklist_scored": false,
+   "settings": "720p，10 秒，24 fps，画幅 16:9（T2V 与 I2V 都在请求中给出）；开启音频",
+   "sampling": "每题 1 个视频（样本 0），用 v2 提示词；尚未评分",
+   "generated": "2026-12-14",
+   "videos": [
+    {
+     "suite": "t2v",
+     "prompt": "t01",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t01-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t02",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t02-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t03",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t03-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t04",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t04-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t05",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t05-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t06",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t06-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t07",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t07-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t08",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t08-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t09",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t09-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t10",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t10-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t11",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t11-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t12",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t12-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t13",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t13-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t14",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t14-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t15",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t15-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t16",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t16-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t17",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t17-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t18",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t18-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t19",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t19-0.mp4"
+    },
+    {
+     "suite": "t2v",
+     "prompt": "t20",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/t2v/t20-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i01",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i01-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i02",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i02-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i03",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i03-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i04",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i04-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i05",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i05-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i06",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i06-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i07",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i07-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i08",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i08-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i09",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i09-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i10",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i10-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i11",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i11-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i12",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i12-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i13",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i13-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i14",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i14-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i15",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i15-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i16",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i16-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i17",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i17-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i18",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i18-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i19",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i19-0.mp4"
+    },
+    {
+     "suite": "i2v",
+     "prompt": "i20",
+     "sample": 0,
+     "prompt_version": "v2",
+     "file": "v/happywan-prime/i2v/i20-0.mp4"
     }
    ]
   }
