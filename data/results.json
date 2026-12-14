@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-13",
  "benchmark": "T2V_Eval core suites: 20 T2V + 20 I2V prompts with itemized yes/no checklists",
  "judge": "DeepSeek Flash V4.1-1017 (deepseek-flash), 16 frames, one call per dimension; camera items by CoTracker + RANSAC",
  "scoring": "video dim score = share of passed items; dim score = mean over videos; total = mean over dims; 95% CI = prompt-clustered Poisson bootstrap, B=2000, seed 0",

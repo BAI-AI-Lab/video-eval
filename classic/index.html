@@ -9,13 +9,13 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>视频评测</a><ul><li><a href="index.html" aria-current="page">概览</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="../report-kling-4.0-2026-12-02.pdf">报告</a></li></ul></div></nav>
+<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>视频评测</a><ul><li><a href="index.html" aria-current="page">概览</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="pairwise.html">成对盲评</a></li><li><a href="index.html#pdfs">报告</a></li></ul></div></nav>
 <main>
 <section class="hero"><div class="wrap">
-<p class="eyebrow">T2V_Eval 核心题库 · 2026-12-08</p>
+<p class="eyebrow">T2V_Eval 核心题库 · 2026-12-13</p>
 <h1>视频生成评测</h1>
 <p class="lead">20 条文生视频与 20 条图生视频提示词，每条附一份逐项的是/否检查表，共 987 项：不只给一个分数，还指出视频没做到提示词里的哪一条要求。</p>
-<div class="ctas"><a class="btn" href="results.html">查看结果</a><a class="more" href="prompts.html">浏览题目与视频</a><a class="more" href="../report-kling-4.0-2026-12-02.pdf">技术报告（PDF）</a></div>
+<div class="ctas"><a class="btn" href="results.html">查看结果</a><a class="more" href="prompts.html">浏览题目与视频</a><a class="more" href="pairwise.html">MAGI-2 vs Kling 4.0 成对盲评</a></div>
 </div></section>
 <section class="section tight"><div class="wrap">
 <div class="vgrid four"><a class="vcard" href="p/t01.html"><video autoplay muted loop playsinline preload="auto" poster="../v/kling-4.0/t2v/t01-0.jpg" src="../v/kling-4.0/t2v/t01-0.mp4"></video><p class="vcap"><b>t01</b> 明亮的现代厨房里，一位系黄色围裙的女人把一个鸡蛋磕进玻璃碗（碗在红色平底锅左边），然后用叉子把蛋打散。镜头固定在台面高度不动。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/t02.html"><video autoplay muted loop playsinline preload="auto" poster="../v/kling-4.0/t2v/t02-0.jpg" src="../v/kling-4.0/t2v/t02-0.mp4"></video><p class="vcap"><b>t02</b> 黄昏时分，两个穿红色雨衣、蓝色雨靴的孩子在湿漉漉的石板路上从左往右跑，踩过水坑溅起水花，店铺暖色灯光倒映在水面上。镜头向右摇跟着他们。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/i01.html"><video autoplay muted loop playsinline preload="auto" poster="../v/kling-4.0/i2v/i01-0.jpg" src="../v/kling-4.0/i2v/i01-0.mp4"></video><p class="vcap"><b>i01</b> 戴紫色头盔的小孩用双脚蹬地，骑着浅蓝色平衡车沿小路慢慢向右滑行，低头看了看前轮，身后的树篱飘下几片叶子。镜头向右摇跟着她。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/i02.html"><video autoplay muted loop playsinline preload="auto" poster="../v/kling-4.0/i2v/i02-0.jpg" src="../v/kling-4.0/i2v/i02-0.mp4"></video><p class="vcap"><b>i02</b> 球员向前挥拍，正手击中网球，球越过球网向右飞去；随后他退回准备姿势。镜头向右摇跟着球。一镜到底，不切换镜头。</p></a></div>
@@ -31,11 +31,16 @@
 <p class="mlinks"><a class="more" href="results.html">结果</a><a class="more" href="../report-kling-4.0-2026-12-02.pdf">技术报告（PDF）</a></p>
 </div><div class="mcard">
 <div class="mhead"><span class="dot m2"></span><h3>MAGI-2</h3><div class="id">Sand AI · <span class="mono">magi-2</span> · 生成于 2026-12-03 至 12-08</div></div>
-<p class="mstatus"><span class="pill">未评分</span> 已收录 120 个视频：T2V 60 个、I2V 60 个，每题 3 个。评分尚未完成，本站没有它的得分，下面的结论只针对 Kling 4.0。</p>
+<p class="mstatus"><span class="pill">未评分</span> 已收录 120 个视频：T2V 60 个、I2V 60 个，每题 3 个。检查表评分尚未完成，下面的得分与要点只针对 Kling 4.0；它与 Kling 4.0 的成对盲评（人工、Claude Opus 5.5 与 GPT-6.3 Astra）见<a href="pairwise.html">成对盲评</a>。</p>
 <ul class="specs"><li><b>20 / 20</b><span>有视频的 T2V 题</span></li><li><b>20 / 20</b><span>有视频的 I2V 题</span></li><li><b>1080p · 10 秒</b><span>生成设置</span></li><li><b>v2</b><span>提示词版本</span></li></ul>
-<p class="mlinks"><a class="more" href="prompts.html">在“题目”中查看它的视频</a></p>
+<p class="mlinks"><a class="more" href="pairwise.html">成对盲评</a><a class="more" href="prompts.html">在“题目”中查看它的视频</a></p>
 </div>
 <p class="note">↑ 越高越好。总分为十个维度的平均，质量分为画面质量、时序一致性、运动质量、物理合理性与结构保真的平均，遵循分为其余五个维度的平均；方括号内为 95% 区间。T2V 与 I2V 的题目和维度不同，两套的总分不直接比较。</p>
+</div></section>
+<section class="section" id="pdfs"><div class="wrap">
+<h2>技术报告</h2>
+<p class="sub">全部报告的源码、数据与复现脚本在 <a href="https://github.com/BAI-AI-Lab/T2V_Eval/tree/main/reports">T2V_Eval/reports</a>。</p>
+<ul class="rlist"><li><a href="../report-kling-4.0-2026-12-02.pdf"><b>Kling 4.0 核心题库技术报告</b></a><span class="sec"> · 2026-12-02</span><br><span class="sec">检查表评分：十个维度的得分、区间、一镜到底与同题差异</span></li><li><a href="../report-magi-2-vs-kling-4.0-pairwise-2026-12-13.pdf"><b>MAGI-2 与 Kling 4.0 的成对盲评：人工、Claude Opus 5.5 与 GPT-6.3 Astra</b></a><span class="sec"> · 2026-12-13</span><br><span class="sec">同一批 80 对视频（Astra 另含样本 2，共 120 对）上三种评审的结论与一致性</span></li><li><a href="../report-magi-2-vs-kling-4.0-checklist-2026-12-04.pdf"><b>MAGI-2 与 Kling 4.0 在 16 道核心题上的检查表对比</b></a><span class="sec"> · 2026-12-04</span><br><span class="sec">DeepSeek 与 Claude 两个 judge 的检查表通过率；检查表得分不等于整体质量</span></li></ul>
 </div></section>
 <section class="section"><div class="wrap">
 <h2>要点</h2>
@@ -55,7 +60,7 @@
 </div></section>
 </main>
 <footer><div class="wrap">
-<p>BAI AI Lab 视频生成评测 · 数据截至 2026-12-08</p>
+<p>BAI AI Lab 视频生成评测 · 数据截至 2026-12-13</p>
 <p>题库、生成与评分用 <a href="https://github.com/BAI-AI-Lab/T2V_Eval">T2V_Eval</a>。视频由被测模型的官方 API 生成，本站播放的是 480p 压缩副本；I2V 输入图取自 VBench-I2V 图集（据其<a href="https://github.com/Vchitect/VBench/tree/master/vbench2_beta_i2v">说明</a>，原图来自 Pexels 与 Pixabay）。</p>
 <p>全部数据：<a href="../data/results.json">data/results.json</a></p>
 <p>另一种版式：<a href="../index.html">BAI 版式</a></p><p>如有任何问题，联系 <a href="https://alberthx86.github.io/" target="_blank" rel="noopener">Albert Huang</a>。</p>
