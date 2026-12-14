@@ -26,7 +26,7 @@
 <section class="section alt" id="compare"><div class="wrap">
 <p class="kicker">Head to head · 对比</p><h2>胜率对比</h2>
 <p class="sub">每对视频中被评审判为更好的一方得 1，持平各得 0.5；两个模型的胜率相加为 100%。比较集为样本 0、1 的 80 对（Kling 4.0 的样本 2 用的是 v1 提示词，只有 GPT-6.3 Astra 评过，见“结果”）。</p>
-<div class="tw"><table><thead><tr><th>评审</th><th class="n">T2V · <span class="dot m2"></span> MAGI-2 ↑</th><th class="n">T2V · <span class="dot m1"></span> Kling 4.0 ↑</th><th class="n">I2V · <span class="dot m2"></span> MAGI-2 ↑</th><th class="n">I2V · <span class="dot m1"></span> Kling 4.0 ↑</th></tr></thead><tbody><tr><td class="nw">人工盲评</td><td class="n">59%</td><td class="n">41%</td><td class="n">48%</td><td class="n">52%</td></tr><tr><td class="nw">Claude Opus 5.5</td><td class="n"><b>78%</b></td><td class="n">22%</td><td class="n">51%</td><td class="n">49%</td></tr><tr><td class="nw">GPT-6.3 Astra</td><td class="n"><b>70%</b></td><td class="n">30%</td><td class="n">41%</td><td class="n">59%</td></tr></tbody></table></div>
+<div class="tw"><table><thead><tr><th>评审</th><th class="n">T2V · <span class="dot m2"></span> MAGI-2 ↑</th><th class="n">T2V · <span class="dot m1"></span> Kling 4.0 ↑</th><th class="n">I2V · <span class="dot m2"></span> MAGI-2 ↑</th><th class="n">I2V · <span class="dot m1"></span> Kling 4.0 ↑</th></tr></thead><tbody><tr><td class="nw">人工盲评</td><td class="n">55%</td><td class="n">45%</td><td class="n">44%</td><td class="n">56%</td></tr><tr><td class="nw">Claude Opus 5.5</td><td class="n"><b>78%</b></td><td class="n">22%</td><td class="n">51%</td><td class="n">49%</td></tr><tr><td class="nw">GPT-6.3 Astra</td><td class="n"><b>70%</b></td><td class="n">30%</td><td class="n">41%</td><td class="n">59%</td></tr></tbody></table></div>
 <p class="note">↑ 越高越好；每格为该模型的胜率；粗体表示 95% 区间不含 50%，即这种评审下差别明显。胜率的 95% 区间与按题符号检验见<a href="results.html#who">结果</a>：文生视频上三种评审都偏向 MAGI-2，但在共同的 80 对上只有 Claude 的按题检验显著；图生视频上两者接近持平。</p>
 <div class="mcard">
 <div class="mhead"><span class="dot m2"></span><h3>MAGI-2</h3><div class="id">Sand AI · <span class="mono">magi-2</span></div></div>
@@ -40,16 +40,16 @@
 <section class="section tight"><div class="wrap">
 <p class="kicker">Key findings · 要点</p><h2>要点</h2>
 <div class="tiles">
-<div class="card"><p class="k">文生视频：三种评审都偏向 MAGI-2</p><p class="v">59 / 78 / 70%</p>
-<p>MAGI-2 胜率（平局计半），依次为人工、Claude、Astra。人工的区间 [43, 74] 包含 50%；共同的 80 对上只有 Claude 的按题符号检验显著（p = 0.013），Astra 加上样本 2 后达到 p = 0.041。</p></div>
+<div class="card"><p class="k">文生视频：三种评审都偏向 MAGI-2</p><p class="v">55 / 78 / 70%</p>
+<p>MAGI-2 胜率（平局计半），依次为人工、Claude、Astra。人工的区间 [39, 71] 包含 50%；共同的 80 对上只有 Claude 的按题符号检验显著（p = 0.013），Astra 加上样本 2 后达到 p = 0.041。</p></div>
 <div class="card"><p class="k">图生视频：接近持平</p><p class="v">41–51%</p>
 <p>三种评审的 MAGI-2 胜率都在这个范围内，区间都包含 50%，按题检验都不显著。</p></div>
-<div class="card"><p class="k">逐对一致率低，人工之间也一样</p><p class="v">53 / 62 / 48%</p>
-<p>Claude 与人工、Astra 与人工、同一对两名人工评审之间的一致率。同一批对上“总猜人工多数”的命中率为 54% 与 57%：Claude 与它相当，Astra 略高但区间包含它。</p></div>
-<div class="card"><p class="k">分歧最大：文生视频的运动与物理</p><p class="v">43 vs 73 / 74%</p>
-<p>人工的 MAGI-2 胜率 [30, 55] 点估计偏向 Kling（区间含 50%）；两个 AI 评审都显著偏向 MAGI-2。AI 评审只看抽帧与短连拍，看不到连续播放的运动。</p></div>
+<div class="card"><p class="k">逐对一致率低，人工之间也一样</p><p class="v">63 / 52 / 53%</p>
+<p>Claude 与人工、Astra 与人工、同一对人工评审两两之间的一致率。同一批对上“总猜人工多数”的命中率为 56% 与 55%：Claude 略高但区间 [51, 75] 包含它，Astra 与它相当。</p></div>
+<div class="card"><p class="k">分歧最大：文生视频的运动与物理</p><p class="v">35 vs 73 / 74%</p>
+<p>人工的 MAGI-2 胜率 [21, 50] 点估计偏向 Kling（区间上端约为 50%）；两个 AI 评审都显著偏向 MAGI-2。AI 评审只看抽帧与短连拍，看不到连续播放的运动。</p></div>
 <div class="card wide"><p class="k">结论</p>
-<p>文生视频上三种评审方向一致，都偏向 MAGI-2，但只有 Claude 的按题检验在共同的 80 对上显著；图生视频上两者接近持平。逐对的判断三种评审都不可靠：AI 评审与人工的一致率不比“总猜人工多数”高多少，而同一对的两名人工评审也只有约一半一致。比较水平接近的视频模型时，AI 评审能给出与人工方向相同的题库层面结论；运动相关的判断应以观看视频的人工结果为准。</p></div>
+<p>文生视频上三种评审方向一致，都偏向 MAGI-2，但只有 Claude 的按题检验在共同的 80 对上显著；图生视频上两者接近持平。逐对的判断三种评审都不可靠：AI 评审与人工的一致率不比“总猜人工多数”明显更高，而同一对的人工评审两两之间也只有约一半一致。比较水平接近的视频模型时，AI 评审能给出与人工方向相同的题库层面结论；运动相关的判断应以观看视频的人工结果为准。</p></div>
 </div>
 </div></section>
 <section class="section" id="pdfs"><div class="wrap">
