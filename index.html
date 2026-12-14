@@ -3,69 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>视频生成评测 · BAI AI Lab</title>
-<meta name="description" content="T2V_Eval 核心题库（20 条 T2V 与 20 条 I2V 提示词，987 个逐项检查项）上的视频生成模型评测：Kling 4.0">
+<title>MAGI-2 vs Kling 4.0 · 视频生成评测 · BAI AI Lab</title>
+<meta name="description" content="MAGI-2 与 Kling 4.0 在 T2V_Eval 核心题库（20 条 T2V 与 20 条 I2V 提示词）上的成对盲评对比：人工、Claude Opus 5.5 与 GPT-6.3 Astra">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>视频生成评测 · VIDEO BENCH</em></span></a><ul><li><a href="index.html" aria-current="page">概览</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html">原理</a></li><li><a href="results.html">结果</a></li><li><a href="pairwise.html">成对盲评</a></li><li><a href="index.html#pdfs" class="cta">报告</a></li></ul></div></nav>
+<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>视频生成评测 · VIDEO BENCH</em></span></a><ul><li><a href="index.html" aria-current="page">概览</a></li><li><a href="results.html">结果</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html">原理</a></li><li><a href="index.html#pdfs" class="cta">报告</a></li></ul></div></nav>
 <main>
 <section class="hero"><div class="wrap hero-inner">
 <p class="eyebrow"><i></i>BAI AI Lab · Video Generation Bench · 2026-12-13</p>
-<h1>逐项看清<br>视频生成<span class="hl">做到了什么</span></h1>
-<p class="lead">20 条文生视频与 20 条图生视频提示词，每条附一份逐项的是/否检查表，共 987 项：不只给一个分数，还指出视频没做到提示词里的哪一条要求。</p>
-<div class="ctas"><a class="btn" href="results.html">查看结果 →</a><a class="btn ghost" href="prompts.html">浏览题目与视频</a><a class="more" href="pairwise.html">MAGI-2 vs Kling 4.0 成对盲评</a></div>
+<h1>MAGI-2 vs Kling 4.0<br><span class="hl">谁的视频更好</span></h1>
+<p class="lead">同一套 40 条提示词（20 条文生视频、20 条图生视频），两个模型各生成 3 个视频；同题同号的两个视频配成一对，由人工、Claude Opus 5.5 与 GPT-6.3 Astra 三种评审分别盲评哪个更好（共同比较 80 对）。</p>
+<div class="ctas"><a class="btn" href="results.html">查看对比结果 →</a><a class="btn ghost" href="prompts.html">逐题看两个模型的视频</a></div>
 </div>
-<div class="hero-stats"><div class="wrap"><div class="hero-stats-inner"><div class="cell"><div class="num">40</div><div class="lab">提示词 · Prompts</div></div><div class="cell"><div class="num">987</div><div class="lab">检查项 · Checklist items</div></div><div class="cell"><div class="num">240</div><div class="lab">视频 · Videos</div></div><div class="cell"><div class="num">02</div><div class="lab">收录模型 · Models</div></div></div></div></div>
+<div class="hero-stats"><div class="wrap"><div class="hero-stats-inner"><div class="cell"><div class="num">40</div><div class="lab">提示词 · Prompts</div></div><div class="cell"><div class="num">80</div><div class="lab">成对比较 · Pairs</div></div><div class="cell"><div class="num">03</div><div class="lab">评审 · Evaluators</div></div><div class="cell"><div class="num">02</div><div class="lab">模型 · Models</div></div></div></div></div>
 </section>
 <section class="section tight"><div class="wrap">
-<div class="vgrid four"><a class="vcard" href="p/t01.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/t2v/t01-0.jpg" src="v/kling-4.0/t2v/t01-0.mp4"></video><p class="vcap"><b>t01</b> 明亮的现代厨房里，一位系黄色围裙的女人把一个鸡蛋磕进玻璃碗（碗在红色平底锅左边），然后用叉子把蛋打散。镜头固定在台面高度不动。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/t02.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/t2v/t02-0.jpg" src="v/kling-4.0/t2v/t02-0.mp4"></video><p class="vcap"><b>t02</b> 黄昏时分，两个穿红色雨衣、蓝色雨靴的孩子在湿漉漉的石板路上从左往右跑，踩过水坑溅起水花，店铺暖色灯光倒映在水面上。镜头向右摇跟着他们。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/i01.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/i2v/i01-0.jpg" src="v/kling-4.0/i2v/i01-0.mp4"></video><p class="vcap"><b>i01</b> 戴紫色头盔的小孩用双脚蹬地，骑着浅蓝色平衡车沿小路慢慢向右滑行，低头看了看前轮，身后的树篱飘下几片叶子。镜头向右摇跟着她。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/i02.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/i2v/i02-0.jpg" src="v/kling-4.0/i2v/i02-0.mp4"></video><p class="vcap"><b>i02</b> 球员向前挥拍，正手击中网球，球越过球网向右飞去；随后他退回准备姿势。镜头向右摇跟着球。一镜到底，不切换镜头。</p></a></div>
-<p class="note center">Kling 4.0 生成的视频（每题样本 0），点击查看该题的全部视频与逐项判定。</p>
+<div class="vgrid four"><a class="vcard" href="p/t01.html"><video autoplay muted loop playsinline preload="auto" poster="v/magi-2/t2v/t01-0.jpg" src="v/magi-2/t2v/t01-0.mp4"></video><p class="vcap"><b>t01 · MAGI-2</b> 明亮的现代厨房里，一位系黄色围裙的女人把一个鸡蛋磕进玻璃碗（碗在红色平底锅左边），然后用叉子把蛋打散。镜头固定在台面高度不动。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/t01.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/t2v/t01-0.jpg" src="v/kling-4.0/t2v/t01-0.mp4"></video><p class="vcap"><b>t01 · Kling 4.0</b> 明亮的现代厨房里，一位系黄色围裙的女人把一个鸡蛋磕进玻璃碗（碗在红色平底锅左边），然后用叉子把蛋打散。镜头固定在台面高度不动。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/i01.html"><video autoplay muted loop playsinline preload="auto" poster="v/magi-2/i2v/i01-0.jpg" src="v/magi-2/i2v/i01-0.mp4"></video><p class="vcap"><b>i01 · MAGI-2</b> 戴紫色头盔的小孩用双脚蹬地，骑着浅蓝色平衡车沿小路慢慢向右滑行，低头看了看前轮，身后的树篱飘下几片叶子。镜头向右摇跟着她。一镜到底，不切换镜头。</p></a><a class="vcard" href="p/i01.html"><video autoplay muted loop playsinline preload="auto" poster="v/kling-4.0/i2v/i01-0.jpg" src="v/kling-4.0/i2v/i01-0.mp4"></video><p class="vcap"><b>i01 · Kling 4.0</b> 戴紫色头盔的小孩用双脚蹬地，骑着浅蓝色平衡车沿小路慢慢向右滑行，低头看了看前轮，身后的树篱飘下几片叶子。镜头向右摇跟着她。一镜到底，不切换镜头。</p></a></div>
+<p class="note center">同一道题两个模型的样本 0（左 MAGI-2，右 Kling 4.0），点击查看该题全部视频与三种评审的判断。</p>
 </div></section>
-<section class="section alt" id="reports"><div class="wrap">
-<p class="kicker">Models · 模型</p><h2>收录的模型</h2>
-<p class="sub">Kling 4.0 每条提示词生成 3 个视频，judge 为 DeepSeek Flash V4.1-1017，区间按提示词聚类 bootstrap；分数只与同一题库、同一 judge 设置下的其他运行比较。MAGI-2 目前只有视频，尚未评分。</p>
+<section class="section alt" id="compare"><div class="wrap">
+<p class="kicker">Head to head · 对比</p><h2>胜率对比</h2>
+<p class="sub">每对视频中被评审判为更好的一方得 1，持平各得 0.5；两个模型的胜率相加为 100%。比较集为样本 0、1 的 80 对（Kling 4.0 的样本 2 用的是 v1 提示词，只有 GPT-6.3 Astra 评过，见“结果”）。</p>
+<div class="tw"><table><thead><tr><th>评审</th><th class="n">T2V · <span class="dot m2"></span> MAGI-2 ↑</th><th class="n">T2V · <span class="dot m1"></span> Kling 4.0 ↑</th><th class="n">I2V · <span class="dot m2"></span> MAGI-2 ↑</th><th class="n">I2V · <span class="dot m1"></span> Kling 4.0 ↑</th></tr></thead><tbody><tr><td class="nw">人工盲评</td><td class="n">59%</td><td class="n">41%</td><td class="n">48%</td><td class="n">52%</td></tr><tr><td class="nw">Claude Opus 5.5</td><td class="n"><b>78%</b></td><td class="n">22%</td><td class="n">51%</td><td class="n">49%</td></tr><tr><td class="nw">GPT-6.3 Astra</td><td class="n"><b>70%</b></td><td class="n">30%</td><td class="n">41%</td><td class="n">59%</td></tr></tbody></table></div>
+<p class="note">↑ 越高越好；每格为该模型的胜率；粗体表示 95% 区间不含 50%，即这种评审下差别明显。胜率的 95% 区间与按题符号检验见<a href="results.html#who">结果</a>：文生视频上三种评审都偏向 MAGI-2，但在共同的 80 对上只有 Claude 的按题检验显著；图生视频上两者接近持平。</p>
 <div class="mcard">
-<div class="mhead"><span class="dot m1"></span><h3>Kling 4.0</h3><div class="id">快手可灵 AI · <span class="mono">kling-4.0</span> · 评测于 2026-12-02</div></div>
-<div class="bigs"><div><div class="big">92.2</div><div class="cap">T2V 总分 ↑ [90.2, 94.1]</div></div><div><div class="big">86.9</div><div class="cap">I2V 总分 ↑ [83.6, 90.0]</div></div></div>
-<ul class="specs"><li><b>92.3</b><span>T2V 质量分 ↑</span></li><li><b>92.0</b><span>T2V 遵循分 ↑</span></li><li><b>89.7</b><span>I2V 质量分 ↑</span></li><li><b>84.2</b><span>I2V 遵循分 ↑</span></li><li><b>120</b><span>视频数（每题 3 个）</span></li><li><b>1,200 元</b><span>生成费用（官方价）</span></li><li><b>206 / 272 秒</b><span>生成时间中位数（T2V / I2V）</span></li><li><b>$0.71</b><span>judge 评分费用（1,089 次调用）</span></li></ul>
-<p class="mlinks"><a class="more" href="results.html">结果</a><a class="more" href="report-kling-4.0-2026-12-02.pdf">技术报告（PDF）</a></p>
+<div class="mhead"><span class="dot m2"></span><h3>MAGI-2</h3><div class="id">Sand AI · <span class="mono">magi-2</span></div></div>
+<ul class="specs"><li><b>120</b><span>视频数</span></li><li><b>3</b><span>每题视频数</span></li><li><b>1080p，10 秒，25 fps，画幅 16:9</b><span>生成设置</span></li><li><b>样本 0、1、2 都用 v2</b><span>提示词版本</span></li><li><b>2026-12-03 至 12-08</b><span>生成时间</span></li></ul>
 </div><div class="mcard">
-<div class="mhead"><span class="dot m2"></span><h3>MAGI-2</h3><div class="id">Sand AI · <span class="mono">magi-2</span> · 生成于 2026-12-03 至 12-08</div></div>
-<p class="mstatus"><span class="pill">未评分</span> 已收录 120 个视频：T2V 60 个、I2V 60 个，每题 3 个。检查表评分尚未完成，下面的得分与要点只针对 Kling 4.0；它与 Kling 4.0 的成对盲评（人工、Claude Opus 5.5 与 GPT-6.3 Astra）见<a href="pairwise.html">成对盲评</a>。</p>
-<ul class="specs"><li><b>20 / 20</b><span>有视频的 T2V 题</span></li><li><b>20 / 20</b><span>有视频的 I2V 题</span></li><li><b>1080p · 10 秒</b><span>生成设置</span></li><li><b>v2</b><span>提示词版本</span></li></ul>
-<p class="mlinks"><a class="more" href="pairwise.html">成对盲评</a><a class="more" href="prompts.html">在“题目”中查看它的视频</a></p>
+<div class="mhead"><span class="dot m1"></span><h3>Kling 4.0</h3><div class="id">快手可灵 AI · <span class="mono">kling-4.0</span></div></div>
+<ul class="specs"><li><b>120</b><span>视频数</span></li><li><b>3</b><span>每题视频数</span></li><li><b>720p，10 秒，24 fps</b><span>生成设置</span></li><li><b>样本 0、1 用 v2，样本 2 用 v1</b><span>提示词版本</span></li><li><b>2026-11-30 至 12-01</b><span>生成时间</span></li></ul>
 </div>
-<p class="note">↑ 越高越好。总分为十个维度的平均，质量分为画面质量、时序一致性、运动质量、物理合理性与结构保真的平均，遵循分为其余五个维度的平均；方括号内为 95% 区间。T2V 与 I2V 的题目和维度不同，两套的总分不直接比较。</p>
+<p class="note">两个模型的生成设置不同（MAGI-2 为 1080p、25 fps，Kling 4.0 为 720p、24 fps）。人工看的是原视频，AI 评审看到的帧缩放到相同尺寸；三种评审的判断方法见<a href="method.html">原理</a>。</p>
+</div></section>
+<section class="section tight"><div class="wrap">
+<p class="kicker">Key findings · 要点</p><h2>要点</h2>
+<div class="tiles">
+<div class="card"><p class="k">文生视频：三种评审都偏向 MAGI-2</p><p class="v">59 / 78 / 70%</p>
+<p>MAGI-2 胜率（平局计半），依次为人工、Claude、Astra。人工的区间 [43, 74] 包含 50%；共同的 80 对上只有 Claude 的按题符号检验显著（p = 0.013），Astra 加上样本 2 后达到 p = 0.041。</p></div>
+<div class="card"><p class="k">图生视频：接近持平</p><p class="v">41–51%</p>
+<p>三种评审的 MAGI-2 胜率都在这个范围内，区间都包含 50%，按题检验都不显著。</p></div>
+<div class="card"><p class="k">逐对一致率低，人工之间也一样</p><p class="v">53 / 62 / 48%</p>
+<p>Claude 与人工、Astra 与人工、同一对两名人工评审之间的一致率。同一批对上“总猜人工多数”的命中率为 54% 与 57%：Claude 与它相当，Astra 略高但区间包含它。</p></div>
+<div class="card"><p class="k">分歧最大：文生视频的运动与物理</p><p class="v">43 vs 73 / 74%</p>
+<p>人工的 MAGI-2 胜率 [30, 55] 点估计偏向 Kling（区间含 50%）；两个 AI 评审都显著偏向 MAGI-2。AI 评审只看抽帧与短连拍，看不到连续播放的运动。</p></div>
+<div class="card wide"><p class="k">结论</p>
+<p>文生视频上三种评审方向一致，都偏向 MAGI-2，但只有 Claude 的按题检验在共同的 80 对上显著；图生视频上两者接近持平。逐对的判断三种评审都不可靠：AI 评审与人工的一致率不比“总猜人工多数”高多少，而同一对的两名人工评审也只有约一半一致。比较水平接近的视频模型时，AI 评审能给出与人工方向相同的题库层面结论；运动相关的判断应以观看视频的人工结果为准。</p></div>
+</div>
 </div></section>
 <section class="section" id="pdfs"><div class="wrap">
 <p class="kicker">Reports · 报告</p><h2>技术报告</h2>
 <p class="sub">全部报告的源码、数据与复现脚本在 <a href="https://github.com/BAI-AI-Lab/T2V_Eval/tree/main/reports">T2V_Eval/reports</a>。</p>
 <ul class="rlist"><li><a href="report-kling-4.0-2026-12-02.pdf"><b>Kling 4.0 核心题库技术报告</b></a><span class="sec"> · 2026-12-02</span><br><span class="sec">检查表评分：十个维度的得分、区间、一镜到底与同题差异</span></li><li><a href="report-magi-2-vs-kling-4.0-pairwise-2026-12-13.pdf"><b>MAGI-2 与 Kling 4.0 的成对盲评：人工、Claude Opus 5.5 与 GPT-6.3 Astra</b></a><span class="sec"> · 2026-12-13</span><br><span class="sec">同一批 80 对视频（Astra 另含样本 2，共 120 对）上三种评审的结论与一致性</span></li><li><a href="report-magi-2-vs-kling-4.0-checklist-2026-12-04.pdf"><b>MAGI-2 与 Kling 4.0 在 16 道核心题上的检查表对比</b></a><span class="sec"> · 2026-12-04</span><br><span class="sec">DeepSeek 与 Claude 两个 judge 的检查表通过率；检查表得分不等于整体质量</span></li></ul>
 </div></section>
-<section class="section"><div class="wrap">
-<p class="kicker">Key findings · 要点</p><h2>要点</h2>
-<p class="sub">Kling 4.0 的结果，数字均来自本次评测记录，计算方法见“原理”，完整分析见技术报告。</p>
-<div class="tiles">
-<a class="card" href="results.html#kind"><p class="k">五类检查项中通过率最低：顺序项</p><p class="v">69.4%</p>
-<p>T2V 中要求事件按先后顺序发生的检查项通过率，I2V 为 70.4%；事件项为 86.3% 与 86.2%。事件本身常能出现，多步事件的先后与完成度更难满足。</p></a>
-<a class="card" href="results.html#main"><p class="k">I2V 要求的小幅变化</p><p class="v">67.8</p>
-<p>I2V“文本要求的变化”维度的得分，I2V 十个维度中最低。低运动幅度的题中，通用的运动质量项“描述中的小幅运动看得见，其余画面保持平静”也只通过 62.5%。</p></a>
-<a class="card" href="results.html#cuts"><p class="k">一句话去掉了切镜</p><p class="v">3/20 → 0/40</p>
-<p>Kling 4.0 默认开启智能分镜，接口没有开关。不要求一镜到底时，3/20 个 T2V 视频从全景切到特写；提示词末尾加上 “One continuous shot, no cuts.” 后，40 个视频中没有切镜。</p></a>
-<a class="card" href="results.html#spread"><p class="k">同一提示词的视频之间</p><p class="v">2.9 / 5.4 分</p>
-<p>同一题两个 v2 视频的总分相差中位数（T2V / I2V），三个视频的极差最大为 20.0 与 33.0 分。组内相关系数为 0.31 与 0.48；T2V 更低，是因为它的题目之间差别更小，而不是同一题目的视频差别更大。</p></a>
-<div class="card wide"><p class="k">结论</p>
-<p>Kling 4.0 的 T2V 总分为 92.2，I2V 为 86.9。它的长处是 T2V 的时序一致性、运动质量、属性绑定与内容完整，以及 I2V 的时序一致性与首帧主体保真（均在 95 分以上）；短处是多步事件的完成与先后顺序，以及 I2V 中提示词要求的小幅变化。同一提示词的视频之间差别很大，评测这类模型应为每条提示词生成多个视频并报告区间。生成 120 个视频按官方价计 1,200 元，judge 评分约 4.74 元，只占约 0.4%。</p></div>
-</div>
-</div></section>
 </main>
 <footer class="ft"><div class="wrap">
 <div class="ft-top">
 <div class="ft-brand"><a class="brand" href="index.html"><span class="mark">AI</span><span class="name">BAI AI Lab<em>视频生成评测 · VIDEO BENCH</em></span></a>
-<p class="ft-slogan">逐项检查表评测视频生成模型<br><i>Itemized checklists · per-item verdicts · prompt-clustered intervals</i></p></div>
-<div class="ft-col"><h4>页面</h4><a href="index.html">概览</a><a href="prompts.html">题目</a><a href="method.html">原理</a><a href="results.html">结果</a><a href="pairwise.html">成对盲评</a><a href="index.html#pdfs">报告</a></div>
+<p class="ft-slogan">成对盲评对比 MAGI-2 与 Kling 4.0<br><i>Pairwise blind review · human, Claude, Astra</i></p></div>
+<div class="ft-col"><h4>页面</h4><a href="index.html">概览</a><a href="results.html">结果</a><a href="prompts.html">题目</a><a href="method.html">原理</a><a href="index.html#pdfs">报告</a></div>
 <div class="ft-col"><h4>数据与代码</h4><a href="data/results.json">data/results.json</a><a href="https://github.com/BAI-AI-Lab/T2V_Eval">T2V_Eval</a><a href="classic/index.html">Apple 风格版式</a></div>
 </div>
 <div class="ft-bottom">

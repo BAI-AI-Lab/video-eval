@@ -4,19 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>原理 · 视频生成评测</title>
-<meta name="description" content="T2V_Eval 核心题库的检查表设计、judge 调用、计分与统计方法">
+<meta name="description" content="MAGI-2 与 Kling 4.0 成对盲评的方法（人工、Claude Opus 5.5、GPT-6.3 Astra），以及 Kling 4.0 单模型检查表的设计与计分">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>视频评测</a><ul><li><a href="index.html">概览</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html" aria-current="page">原理</a></li><li><a href="results.html">结果</a></li><li><a href="pairwise.html">成对盲评</a></li><li><a href="index.html#pdfs">报告</a></li></ul></div></nav>
+<nav class="nav"><div class="nav-in"><a class="brand" href="index.html"><span class="hide-sm">BAI AI Lab </span>视频评测</a><ul><li><a href="index.html">概览</a></li><li><a href="results.html">结果</a></li><li><a href="prompts.html">题目</a></li><li><a href="method.html" aria-current="page">原理</a></li><li><a href="index.html#pdfs">报告</a></li></ul></div></nav>
 <main>
 <section class="hero small"><div class="wrap">
 <h1>原理</h1>
-<p class="lead">逐项的是/否检查表、每个维度一次 judge 调用、工具测量的镜头运动，以及按提示词聚类的区间。</p>
+<p class="lead">两个模型用同一套题目各生成 3 个视频，同题同号的两个视频配成一对，由三种评审分别盲评；下半页是只用于 Kling 4.0 单模型评分的逐项检查表。</p>
 </div></section>
 <section class="section tight"><div class="wrap">
-<h2>为什么要逐项检查</h2>
+<h2>成对盲评</h2>
+<figure class="inimg" style="max-width:100%"><img src="../pw/fig2_pipeline.png" alt="评测流程" loading="lazy"><figcaption>实线框为两个模型共用的题库与视频，虚线框为三种相互独立的评审。</figcaption></figure>
+<ul class="list">
+<li><b>配对。</b>同一道题、同一样本号的 MAGI-2 视频与 Kling 4.0 视频为一对。Kling 4.0 的样本 2 生成时用 v1 提示词（没有“一镜到底”一句），因此三种评审的共同比较集是样本 0、1 的 80 对；样本 2 的 40 对只有 GPT-6.3 Astra 评过，单独报告。</li>
+<li><b>人工盲评。</b>3 名评审在网页上看两个视频并排播放，不知道哪个是哪个模型，左右随机；对整体、画面质量、运动与物理、提示词遵循四项各打五档（一方明显更好、略好、差不多、另一方略好、明显更好），评了样本 0、1 的 80 对，每对 1–2 人；每人另有 3 对重复出现，用来检查同一个人前后是否一致。</li>
+<li><b>Claude Opus 5.5。</b>每对由一个独立的子代理判断，看不到模型名和人工评分。每段视频看 16 张静帧与 4 组连拍（I2V 另附输入图），在 12 个维度上逐一比较；每个维度两种左右顺序各问一次，同向或一方持平时取该方向，相反时记为持平。镜头运动由工具测量后计入“镜头与风格”。一对的整体倾向是 12 个维度判定之和的符号；分项时维度归入画面质量、运动与物理、提示词遵循三项。</li>
+<li><b>GPT-6.3 Astra。</b>单名评审，每段视频看 8 帧，按与人工相同的四项五档打分，只评一种顺序；评了全部 120 对（含样本 2）。</li>
+<li><b>胜率与统计。</b>胜率 = 判为更好的对数 + 一半持平，除以对数；两个模型的胜率相加为 100%。区间按提示词聚类 bootstrap（B = 2000），另按题做精确双侧符号检验。人工、Claude 与 Astra 之间的一致率只计双方都判出胜负的对，并与“总猜人工多数一方”的基线比较。</li>
+</ul>
+<h2 class="mt">被测模型与设置</h2>
+<div class="tw"><table><thead><tr><th>模型</th><th>API 模型名</th><th>生成设置</th><th>采样</th><th>生成时间</th></tr></thead><tbody><tr><td class="nw"><span class="dot m1"></span> Kling 4.0</td><td class="nw"><span class="mono">kling-4.0</span></td><td>720p，10 秒，24 fps；T2V 画幅 16:9，I2V 输出随输入图</td><td>样本 0、1 用 v2 提示词（末尾有 “One continuous shot, no cuts.”），样本 2 用 v1 提示词</td><td class="nw">2026-11-30 至 12-01</td></tr><tr><td class="nw"><span class="dot m2"></span> MAGI-2</td><td class="nw"><span class="mono">magi-2</span></td><td>1080p，10 秒，25 fps，画幅 16:9（T2V 与 I2V 都在请求中给出）；接口默认同时生成音频</td><td>每题 3 个视频（样本 0、1、2），都用 v2 提示词</td><td class="nw">2026-12-03 至 12-08</td></tr></tbody></table></div>
+</div></section>
+<section class="section alt"><div class="wrap">
+<h2>附：逐项检查表（Kling 4.0 单模型评分）</h2>
+<p class="sub">在成对盲评之前，Kling 4.0 先用下面的逐项检查表单独评过分，结果见<a href="kling.html">Kling 4.0 检查表</a>；两个模型的对比不使用这套分数。</p>
+<h3>为什么要逐项检查</h3>
 <p>现有的视频生成评测大多用专门模型逐维度打连续分 <span class="cite">[<a href="method.html#ref-1">1</a>, <a href="method.html#ref-2">2</a>, <a href="method.html#ref-3">3</a>]</span>，或给整段视频一个总分 <span class="cite">[<a href="method.html#ref-4">4</a>, <a href="method.html#ref-5">5</a>]</span>。这样评测新模型至少有三个不足：</p>
 <ul class="list">
 <li><b>定位不到失败。</b>连续分或整段分数降低时，看不出是哪一条要求没做到：是事件没发生、顺序错了、镜头没按要求运动，还是手指多了一根。</li>
@@ -24,7 +39,7 @@
 <li><b>没有区间。</b>同一条提示词多次生成的视频差别很大，只给点估计时，模型之间的差距和抽样波动混在一起 <span class="cite">[<a href="method.html#ref-6">6</a>]</span>。</li>
 </ul>
 
-<h2 class="mt">题库</h2>
+<h3>题库与检查表</h3>
 <p class="sub">20 条 T2V 与 20 条 I2V 提示词，每条附一份逐项的检查表，共 987 项。</p>
 <ul class="list">
 <li><b>一项一事实，一项一维度。</b>每个检查项只陈述一件可以从画面判断的事，并只属于一个维度；一处错误（例如多出一根手指）只在一个维度扣分。</li>
@@ -53,9 +68,7 @@
 <h3>统计方法</h3>
 <p>区间采用按提示词聚类的 Poisson bootstrap <span class="cite">[<a href="method.html#ref-9">9</a>]</span>：每次重抽样给每条提示词一个 Poisson(1) 权重，按权重重算各维度的加权平均，共 B = 2000 次，随机种子固定为 0，取 2.5% 与 97.5% 分位数。权重只取决于提示词，同一提示词在各维度中权重相同，因此总分的区间计入了维度之间通过共享提示词产生的相关。比较两版提示词时，同一提示词在两组中使用同一组权重，得到配对差值的区间；另按题做精确双侧符号检验，相差不到 0.05 分记为持平。同一提示词几个视频之间的一致程度用单因素随机效应的组内相关系数 ICC(1) 衡量。</p>
 
-<h2 class="mt">被测模型与设置</h2>
-<div class="tw"><table><thead><tr><th>模型</th><th>API 模型名</th><th>生成设置</th><th>采样</th><th>生成时间</th></tr></thead><tbody><tr><td class="nw"><span class="dot m1"></span> Kling 4.0</td><td class="nw"><span class="mono">kling-4.0</span></td><td>720p，10 秒，24 fps；T2V 画幅 16:9，I2V 输出随输入图</td><td>样本 0、1 用 v2 提示词（末尾有 “One continuous shot, no cuts.”），样本 2 用 v1 提示词</td><td class="nw">2026-11-30 至 12-01</td></tr><tr><td class="nw"><span class="dot m2"></span> MAGI-2<span class="sec">（未评分）</span></td><td class="nw"><span class="mono">magi-2</span></td><td>1080p，10 秒，25 fps，画幅 16:9（T2V 与 I2V 都在请求中给出）；接口默认同时生成音频</td><td>每题 3 个视频（样本 0、1、2），都用 v2 提示词</td><td class="nw">2026-12-03 至 12-08</td></tr></tbody></table></div>
-<p class="note">judge 为 DeepSeek Flash V4.1-1017（API 模型名 <span class="mono">deepseek-flash</span>）<span class="cite">[<a href="method.html#ref-10">10</a>, <a href="method.html#ref-11">11</a>]</span>，评分的模型用同一组 judge 设置。Kling 4.0 默认开启智能分镜，接口没有关闭的开关 <span class="cite">[<a href="method.html#ref-12">12</a>]</span>；它的 T2V 与 I2V 接口也没有音频参数 <span class="cite">[<a href="method.html#ref-13">13</a>]</span>；judge 只看画面。</p>
+<p class="note">检查表的 judge 为 DeepSeek Flash V4.1-1017（API 模型名 <span class="mono">deepseek-flash</span>）<span class="cite">[<a href="method.html#ref-10">10</a>, <a href="method.html#ref-11">11</a>]</span>，评分的模型用同一组 judge 设置。Kling 4.0 默认开启智能分镜，接口没有关闭的开关 <span class="cite">[<a href="method.html#ref-12">12</a>]</span>；它的 T2V 与 I2V 接口也没有音频参数 <span class="cite">[<a href="method.html#ref-13">13</a>]</span>；judge 只看画面。</p>
 
 <h2 class="mt">参考文献</h2>
 <ol class="refs"><li id="ref-1">Ziqi Huang, Yinan He, Jiashuo Yu, et al. VBench: Comprehensive Benchmark Suite for Video Generative Models. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024. <a href="https://doi.org/10.1109/CVPR52733.2024.02060">https://doi.org/10.1109/CVPR52733.2024.02060</a></li><li id="ref-2">Ziqi Huang, Fan Zhang, Xiaojie Xu, et al. VBench++: Comprehensive and Versatile Benchmark Suite for Video Generative Models. IEEE Transactions on Pattern Analysis and Machine Intelligence, 48(3):3268–3285, 2026. <a href="https://doi.org/10.1109/TPAMI.2025.3633890">https://doi.org/10.1109/TPAMI.2025.3633890</a></li><li id="ref-3">Yaofang Liu, Xiaodong Cun, Xuebo Liu, et al. EvalCrafter: Benchmarking and Evaluating Large Video Generation Models. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024. <a href="https://doi.org/10.1109/CVPR52733.2024.02090">https://doi.org/10.1109/CVPR52733.2024.02090</a></li><li id="ref-4">Xuan He, Dongfu Jiang, Ge Zhang, et al. VideoScore: Building Automatic Metrics to Simulate Fine-grained Human Feedback for Video Generation. Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2024. <a href="https://doi.org/10.18653/v1/2024.emnlp-main.127">https://doi.org/10.18653/v1/2024.emnlp-main.127</a></li><li id="ref-5">Yuanxin Liu, Rui Zhu, Shuhuai Ren, et al. UVE: Are MLLMs Unified Evaluators for AI-Generated Videos? Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, 2025. <a href="https://openreview.net/forum?id=jjdqnI8mTt">https://openreview.net/forum?id=jjdqnI8mTt</a></li><li id="ref-6">Evan Miller. Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations. arXiv:2411.00640, 2024. <a href="https://arxiv.org/abs/2411.00640">https://arxiv.org/abs/2411.00640</a></li><li id="ref-7">Nikita Karaev, Ignacio Rocco, Benjamin Graham, et al. CoTracker: It Is Better to Track Together. Computer Vision – ECCV 2024, 2024. <a href="https://doi.org/10.1007/978-3-031-73033-7_2">https://doi.org/10.1007/978-3-031-73033-7_2</a></li><li id="ref-8">Martin A. Fischler, Robert C. Bolles. Random Sample Consensus: A Paradigm for Model Fitting with Applications to Image Analysis and Automated Cartography. Communications of the ACM, 24(6):381–395, 1981. <a href="https://doi.org/10.1145/358669.358692">https://doi.org/10.1145/358669.358692</a></li><li id="ref-9">B. Efron. Bootstrap Methods: Another Look at the Jackknife. The Annals of Statistics, 7(1):1–26, 1979. <a href="https://doi.org/10.1214/aos/1176344552">https://doi.org/10.1214/aos/1176344552</a></li><li id="ref-10">DeepSeek. Models &amp; Pricing. 2026. <a href="https://api-docs.deepseek.com/quick_start/pricing">https://api-docs.deepseek.com/quick_start/pricing</a></li><li id="ref-11">DeepSeek. Vision (Image Understanding). 2026. <a href="https://api-docs.deepseek.com/guides/vision/">https://api-docs.deepseek.com/guides/vision/</a></li><li id="ref-12">Kuaishou Technology. Kling 4.0 使用指南. 2026. <a href="https://klingai.com/document-api/api/usage-guide/kling-4-0">https://klingai.com/document-api/api/usage-guide/kling-4-0</a></li><li id="ref-13">Kuaishou Technology. Kling 4.0 - 文生视频. 2026. <a href="https://klingai.com/document-api/api/video/4-0/text-to-video">https://klingai.com/document-api/api/video/4-0/text-to-video</a></li></ol>

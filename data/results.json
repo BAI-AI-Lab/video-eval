@@ -1,8 +1,121 @@
 {
  "date": "2026-12-13",
- "benchmark": "T2V_Eval core suites: 20 T2V + 20 I2V prompts with itemized yes/no checklists",
- "judge": "DeepSeek Flash V4.1-1017 (deepseek-flash), 16 frames, one call per dimension; camera items by CoTracker + RANSAC",
- "scoring": "video dim score = share of passed items; dim score = mean over videos; total = mean over dims; 95% CI = prompt-clustered Poisson bootstrap, B=2000, seed 0",
+ "benchmark": "T2V_Eval core suites: 20 T2V + 20 I2V prompts",
+ "comparison": {
+  "models": [
+   "magi-2",
+   "kling-4.0"
+  ],
+  "method": "pairwise blind review of same-prompt same-sample video pairs by human raters, Claude Opus 5.5 (12 dimensions, both orders) and GPT-6.3 Astra (4 items); win rate = (better + tie/2) / pairs; common set = samples 0 and 1 (80 pairs); astra120 adds sample 2 (Kling 4.0 on the v1 prompt); 95% CI = prompt-clustered bootstrap, B=2000",
+  "overall": {
+   "t2v": {
+    "human": {
+     "pairs": 40,
+     "magi2_better": 20,
+     "tie": 7,
+     "kling40_better": 13,
+     "magi2_winrate": 0.5875,
+     "kling40_winrate": 0.4125,
+     "magi2_winrate_ci95": [
+      0.425,
+      0.7375
+     ]
+    },
+    "claude": {
+     "pairs": 40,
+     "magi2_better": 29,
+     "tie": 4,
+     "kling40_better": 7,
+     "magi2_winrate": 0.775,
+     "kling40_winrate": 0.225,
+     "magi2_winrate_ci95": [
+      0.65,
+      0.9
+     ]
+    },
+    "astra": {
+     "pairs": 40,
+     "magi2_better": 28,
+     "tie": 0,
+     "kling40_better": 12,
+     "magi2_winrate": 0.7,
+     "kling40_winrate": 0.3,
+     "magi2_winrate_ci95": [
+      0.525,
+      0.875
+     ]
+    },
+    "astra120": {
+     "pairs": 60,
+     "magi2_better": 44,
+     "tie": 0,
+     "kling40_better": 16,
+     "magi2_winrate": 0.7333333333333333,
+     "kling40_winrate": 0.266667,
+     "magi2_winrate_ci95": [
+      0.5833333333333334,
+      0.8833333333333333
+     ]
+    }
+   },
+   "i2v": {
+    "human": {
+     "pairs": 40,
+     "magi2_better": 15,
+     "tie": 8,
+     "kling40_better": 17,
+     "magi2_winrate": 0.475,
+     "kling40_winrate": 0.525,
+     "magi2_winrate_ci95": [
+      0.3375,
+      0.625
+     ]
+    },
+    "claude": {
+     "pairs": 40,
+     "magi2_better": 18,
+     "tie": 5,
+     "kling40_better": 17,
+     "magi2_winrate": 0.5125,
+     "kling40_winrate": 0.4875,
+     "magi2_winrate_ci95": [
+      0.3375,
+      0.6875
+     ]
+    },
+    "astra": {
+     "pairs": 40,
+     "magi2_better": 15,
+     "tie": 3,
+     "kling40_better": 22,
+     "magi2_winrate": 0.4125,
+     "kling40_winrate": 0.5875,
+     "magi2_winrate_ci95": [
+      0.25,
+      0.5875
+     ]
+    },
+    "astra120": {
+     "pairs": 60,
+     "magi2_better": 23,
+     "tie": 4,
+     "kling40_better": 33,
+     "magi2_winrate": 0.4166666666666667,
+     "kling40_winrate": 0.583333,
+     "magi2_winrate_ci95": [
+      0.25,
+      0.5916666666666667
+     ]
+    }
+   }
+  },
+  "report": "report-magi-2-vs-kling-4.0-pairwise-2026-12-13.pdf"
+ },
+ "kling40_checklist": {
+  "note": "single-model checklist scores of Kling 4.0 only (models[0].scores); not used for the comparison",
+  "judge": "DeepSeek Flash V4.1-1017 (deepseek-flash), 16 frames, one call per dimension; camera items by CoTracker + RANSAC",
+  "scoring": "video dim score = share of passed items; dim score = mean over videos; total = mean over dims; 95% CI = prompt-clustered Poisson bootstrap, B=2000, seed 0"
+ },
  "prompts": [
   {
    "id": "t01",
@@ -11939,7 +12052,7 @@
    "name": "Kling 4.0",
    "vendor": "快手可灵 AI",
    "api_model": "kling-4.0",
-   "scored": true,
+   "checklist_scored": true,
    "evaluated": "2026-12-02",
    "settings": "720p，10 秒，24 fps；T2V 画幅 16:9，I2V 输出随输入图",
    "sampling": "样本 0、1 用 v2 提示词（末尾有 “One continuous shot, no cuts.”），样本 2 用 v1 提示词",
@@ -17783,7 +17896,7 @@
    "name": "MAGI-2",
    "vendor": "Sand AI",
    "api_model": "magi-2",
-   "scored": false,
+   "checklist_scored": false,
    "settings": "1080p，10 秒，25 fps，画幅 16:9（T2V 与 I2V 都在请求中给出）；接口默认同时生成音频",
    "sampling": "每题 3 个视频（样本 0、1、2），都用 v2 提示词",
    "generated": "2026-12-03 至 12-08",
